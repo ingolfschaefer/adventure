@@ -1,0 +1,55 @@
+{
+  "size": [320, 160],
+  "walkAreas": [
+    {
+      "id": "floor",
+      "outer": [[4, 112], [316, 110], [318, 158], [2, 158]],
+      "holes": []
+    }
+  ],
+  "scale": {
+    "far": {
+      "y": 110,
+      "scale": 0.9
+    },
+    "near": {
+      "y": 158,
+      "scale": 1.0
+    }
+  },
+  "objects": {
+    "stairsUp": {
+      "hotspot": [[0, 20], [48, 20], [48, 110], [0, 110]],
+      "walkTo": [30, 116],
+      "face": "left"
+    },
+    "brewKettle": {
+      "hotspot": [[48, 0], [140, 0], [140, 104], [48, 104]],
+      "walkTo": [94, 116],
+      "face": "back"
+    },
+    "poems": {
+      "hotspot": [[138, 82], [186, 82], [186, 104], [138, 104]],
+      "walkTo": [162, 114],
+      "face": "back"
+    },
+    "barrels": {
+      "hotspot": [[190, 22], [312, 22], [312, 108], [190, 108]],
+      "walkTo": [250, 116],
+      "face": "back"
+    }
+  },
+  "spawns": {
+    "fromCorridor": {
+      "pos": [40, 122],
+      "face": "right"
+    },
+    "mortimer": {
+      "pos": [210, 126],
+      "face": "left"
+    }
+  },
+  "sounds": {
+    "footsteps": "stone"
+  }
+}

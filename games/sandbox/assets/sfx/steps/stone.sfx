@@ -1,0 +1,3 @@
+# a soft step on cobblestones
+layer: wave=noise attack=0 decay=0.05 lowpass=1800 volume=0.35
+layer: wave=sine freq=110 slide=-200 attack=0 decay=0.04 volume=0.25

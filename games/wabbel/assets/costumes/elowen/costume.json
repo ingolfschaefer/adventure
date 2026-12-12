@@ -1,0 +1,62 @@
+{
+  "anchor": [
+    7,
+    43
+  ],
+  "fps": 8,
+  "animations": {
+    "stand_front": {
+      "sheet": "poses.png",
+      "frameSize": [
+        15,
+        44
+      ],
+      "frames": [
+        0
+      ]
+    },
+    "stand_right": {
+      "sheet": "poses.png",
+      "frameSize": [
+        15,
+        44
+      ],
+      "frames": [
+        1
+      ]
+    },
+    "stand_back": {
+      "sheet": "poses.png",
+      "frameSize": [
+        15,
+        44
+      ],
+      "frames": [
+        2
+      ]
+    },
+    "walk_right": {
+      "sheet": "walk_right.png",
+      "frameSize": [
+        20,
+        44
+      ],
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "events": {
+        "1": "step",
+        "4": "step"
+      },
+      "anchor": [
+        10,
+        43
+      ]
+    }
+  }
+}

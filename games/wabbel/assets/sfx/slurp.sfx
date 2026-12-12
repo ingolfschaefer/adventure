@@ -1,0 +1,7 @@
+# slurp – a big gelatinous slurp, then a swallowed "gloomp"
+volume: 0.75
+layer: wave=noise freq=700 to=2600 attack=0.04 hold=0.2 decay=0.12 lowpass=1800 tremolo=26:0.6 volume=0.5   # slurp
+layer: wave=sine  freq=220 to=560 attack=0.03 hold=0.2 decay=0.1 vibrato=19:0.12 volume=0.35
+layer: wave=sine  freq=280 to=85 delay=0.42 attack=0.01 decay=0.2 volume=0.55                                 # gulp
+layer: wave=triangle freq=140 to=60 delay=0.42 attack=0.01 decay=0.18 lowpass=500 volume=0.3
+layer: wave=noise freq=900 delay=0.42 attack=0 decay=0.05 lowpass=800 volume=0.25

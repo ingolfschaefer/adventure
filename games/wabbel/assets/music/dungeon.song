@@ -1,0 +1,57 @@
+# dungeon.song – "Tiptoe Through the Oubliette" (guard room, corridors)
+# Mysterious but not scary: E Aeolian over a low bagpipe-ish drone, a pizzicato bass
+# that tiptoes about (with a cheeky chromatic creep), dripping water and lonely lute plucks.
+# In the B part a sneaky bassoon-like crumhorn takes the tune.
+# Bars are 4/4 (8 eighth-note rows). Form: A A' B B', looping.
+# Sharps are written as flats (Gb = F#, Eb = D#, Bb = A#) because `#` starts a comment.
+
+tempo: 96
+rows-per-beat: 2
+volume: 0.95
+
+# low drones on E and B (the E drone pauses on the B-major bars)
+instrument drone:   wave=saw lowpass=380 attack=0.6 release=0.6 volume=0.07
+# tiptoeing pizzicato bass: short triangle pluck + a tiny square click
+instrument tiptoe:  wave=triangle decay=0.2 release=0.04 lowpass=1500 volume=0.38
+instrument tiptoe:  wave=square duty=0.3 decay=0.02 lowpass=1200 volume=0.05
+# lonely lute plucks with a long ring
+instrument lute:    wave=triangle decay=0.9 release=0.1 lowpass=2600 volume=0.2 pan=0.35
+# water drops: a sine that bends upwards ("plip"), echoes are quieter (`?`)
+instrument drip:    wave=sine decay=0.16 to=720 volume=0.13 pan=-0.45
+# sneaky reed for the B part
+instrument bassoon: wave=square duty=0.5 lowpass=750 attack=0.04 release=0.1 vibrato=4.5:0.004 volume=0.14 pan=-0.1
+
+# --- A: tiptoe and drips (Em ... B) ---
+pattern A1
+  drone:  E2 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -   -  -  -  -  -  -  -
+  drone:  B2 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -   -  -  -  -  -  -  -
+  tiptoe: E2 .  .  .  G2 .  A2 .  | B2 .  .  .  A2 .  G2 .  | E2 .  .  .  G2 .  A2 .  | Bb2 .  B2 .  .  .  .  .
+  lute:   .  .  .  .  .  .  .  .  | .  .  B4 -  -  -  E5 -  | -  -  -  -  -  -  -  -  | .   .  .  .  Gb5 - Eb5 -
+  drip:   .  .  .  B5 -  B5? -  - | -  -  -  -  -  -  -  -  | .  E6 -  E6? - -  -  -  | -   -  -  -  -  -  -  -
+
+pattern A2
+  drone:  -  -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -   -  -  -  -  -  -  -
+  drone:  -  -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -   -  -  -  -  -  -  -
+  tiptoe: E2 .  .  .  G2 .  A2 .  | B2 .  .  .  A2 .  G2 .  | C3 .  .  .  B2 .  A2 .  | B1  .  Gb2 . B1 .  .  .
+  lute:   .  .  .  .  E5 -  -  -  | -  -  -  -  D5 -  B4 -  | -  -  -  -  C5 -  A4 -  | -   -  -  -  Eb5 - Gb5 -
+  drip:   .  .  .  .  .  .  .  A5 | -  A5? -  -  -  -  -  - | .  .  .  .  .  .  .  .  | .   .  .  Gb6 - Gb6? - -
+
+# --- B: the sneaky reed tiptoes along (Em D Em B) ---
+pattern B1
+  drone:  -  -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | .   .  .  .  .  .  .  .
+  drone:  -  -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -   -  -  -  -  -  -  -
+  bassoon: B3 - -  C4 B3 -  -  -  | A3 -  G3 -  Gb3 - -  .  | G3 -  A3 -  B3 -  E4 -  | Eb4 -  -  -  .  .  .  .
+  tiptoe: E2 .  .  .  B1 .  .  .  | D2 .  .  .  Gb2 . A2 .  | E2 .  .  .  G2 .  B2 .  | B1  .  Eb2 . Gb2 . B1 .
+  drip:   .  .  .  .  .  .  .  .  | .  .  .  .  .  .  .  .  | .  .  .  .  .  .  .  .  | .   .  .  .  .  B5 -  B5?
+
+# --- B': the reed climbs, falls, and creeps home (C Am B7 Em) ---
+pattern B2
+  drone:  E2 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | .  .  .  .  .  .  .  .  | E2  -  -  -  -  -  -  -
+  drone:  -  -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -   -  -  -  -  -  -  -
+  bassoon: E4 - -  -  G4 -  E4 -  | C4 -  -  -  A3 -  -  .  | Gb3 - -  -  A3 -  Eb4 - | E4  -  -  -  .  .  .  .
+  tiptoe: C3 .  .  .  G2 .  C3 .  | A2 .  .  .  E2 .  A2 .  | B1 .  .  .  Gb2 . A2 .  | E2  .  .  .  B1 .  .  .
+  lute:   .  .  .  .  .  .  .  .  | .  .  .  .  .  .  .  .  | .  .  .  .  .  .  .  .  | .   .  B4 -  -  -  G4 -
+  drip:   .  .  .  .  .  .  .  .  | .  .  .  .  .  .  .  .  | .  .  .  .  .  .  .  .  | .   .  .  .  .  .  .  .
+
+order: A1 A2 B1 B2
+loop: 0

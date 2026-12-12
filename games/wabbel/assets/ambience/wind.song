@@ -1,0 +1,29 @@
+# wind.song – gusty wind at the dungeon gate
+# Ambience loop of 16 s (generated layout). Beds are one-shot triggers lasting the
+# whole loop; their release tails (and those of late events) wrap seamlessly into the loop start.
+tempo: 120
+rows-per-beat: 4
+volume: 1
+
+# steady wind
+instrument wind: wave=noise highpass=80 lowpass=600 tremolo=0.25:0.5 volume=0.12 attack=0.3 decay=0 sustain=1 sustain-time=15.7 release=1.5
+# pitch-wandering hiss through the bars
+instrument whistle: wave=noise freq=1200 vibrato=0.125:0.4 highpass=400 lowpass=1500 tremolo=0.1875:0.6 volume=0.04 attack=0.3 decay=0 sustain=1 sustain-time=15.7 release=1.5
+# gusts rising
+instrument gust: wave=noise freq=700 to=2200 attack=1.2 decay=2.0 highpass=150 lowpass=1400 volume=0.12
+instrument gustDown: wave=noise freq=1800 to=600 attack=0.8 decay=2.5 highpass=150 lowpass=1600 volume=0.1 pan=-0.3
+# eerie howl
+instrument howl: wave=sine noise=0.35 attack=0.9 decay=0.5 sustain=0.7 release=1.2 vibrato=0.6:0.05 lowpass=1500 volume=0.025
+# the old gate creaking far off
+instrument creak: wave=saw freq=60 to=85 attack=0.1 decay=0.7 vibrato=4:0.15 highpass=300 lowpass=1200 volume=0.03 pan=0.4
+
+pattern A
+  wind    : x   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  whistle : x   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  gust    : -   -   -   -   -   -   -   -   | -   -   -   -   x   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   X   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  gustDown: -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   x   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   x   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  howl    : -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   E5  -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   .   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | D5? -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   .   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  creak   : -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   x   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+
+order: A
+loop: 0

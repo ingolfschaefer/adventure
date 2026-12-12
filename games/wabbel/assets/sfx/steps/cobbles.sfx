@@ -1,0 +1,4 @@
+# cobbles – a step on cobblestones: soft scuff plus a tiny stone click
+layer: wave=noise freq=6000 attack=0 decay=0.05 lowpass=1800 volume=0.35
+layer: wave=sine  freq=110 to=70 attack=0 decay=0.04 volume=0.25
+layer: wave=square duty=0.5 freq=2100 attack=0 decay=0.008 lowpass=5000 volume=0.06

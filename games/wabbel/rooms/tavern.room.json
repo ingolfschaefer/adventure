@@ -1,0 +1,66 @@
+{
+  "size": [320, 160],
+  "walkAreas": [
+    {
+      "id": "floor",
+      "outer": [[4, 108], [316, 104], [318, 158], [2, 158]],
+      "holes": [
+        [[72, 100], [138, 100], [138, 106], [72, 106]]
+      ]
+    }
+  ],
+  "scale": {
+    "far": {
+      "y": 104,
+      "scale": 0.9
+    },
+    "near": {
+      "y": 158,
+      "scale": 1.0
+    }
+  },
+  "objects": {
+    "fireplace": {
+      "hotspot": [[0, 10], [74, 10], [74, 104], [0, 104]],
+      "walkTo": [60, 112],
+      "face": "left"
+    },
+    "armTable": {
+      "hotspot": [[84, 74], [128, 74], [128, 104], [84, 104]],
+      "walkTo": [106, 112],
+      "face": "back"
+    },
+    "hirelingsNotice": {
+      "hotspot": [[150, 34], [167, 34], [167, 61], [150, 61]],
+      "walkTo": [158, 112],
+      "face": "back"
+    },
+    "tankards": {
+      "hotspot": [[174, 28], [282, 28], [282, 60], [174, 60]],
+      "walkTo": [228, 128],
+      "face": "back"
+    },
+    "door": {
+      "hotspot": [[288, 26], [320, 26], [320, 104], [288, 104]],
+      "walkTo": [300, 112],
+      "face": "right"
+    }
+  },
+  "spawns": {
+    "fromMarket": {
+      "pos": [296, 116],
+      "face": "left"
+    },
+    "grunzhilde": {
+      "pos": [70, 122],
+      "face": "right"
+    },
+    "truhe": {
+      "pos": [228, 116],
+      "face": "front"
+    }
+  },
+  "sounds": {
+    "footsteps": "wood"
+  }
+}

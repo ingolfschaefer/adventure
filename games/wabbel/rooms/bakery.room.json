@@ -1,0 +1,61 @@
+{
+  "size": [320, 160],
+  "walkAreas": [
+    {
+      "id": "floor",
+      "outer": [[2, 118], [40, 114], [316, 114], [318, 158], [2, 158]],
+      "holes": []
+    }
+  ],
+  "scale": {
+    "far": {
+      "y": 114,
+      "scale": 0.9
+    },
+    "near": {
+      "y": 158,
+      "scale": 1.0
+    }
+  },
+  "objects": {
+    "door": {
+      "hotspot": [[0, 24], [54, 24], [54, 114], [0, 114]],
+      "walkTo": [24, 120],
+      "face": "left"
+    },
+    "breadShelf": {
+      "hotspot": [[58, 16], [150, 16], [150, 110], [58, 110]],
+      "walkTo": [104, 120],
+      "face": "back"
+    },
+    "jellyBowl": {
+      "hotspot": [[186, 62], [226, 62], [226, 82], [186, 82]],
+      "walkTo": [206, 120],
+      "face": "back",
+      "pos": [184, 60]
+    },
+    "oven": {
+      "hotspot": [[238, 0], [290, 0], [290, 110], [238, 110]],
+      "walkTo": [262, 120],
+      "face": "back"
+    },
+    "flourSacks": {
+      "hotspot": [[284, 64], [318, 64], [318, 110], [284, 110]],
+      "walkTo": [296, 122],
+      "face": "right"
+    }
+  },
+  "spawns": {
+    "fromMarket": {
+      "pos": [30, 124],
+      "face": "right"
+    },
+    "krume": {
+      "pos": [170, 122],
+      "face": "front"
+    }
+  },
+  "sounds": {
+    "footsteps": "tiles"
+  }
+}

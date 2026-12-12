@@ -1,0 +1,15 @@
+[package]
+name = "gaukler-web"
+version = "0.1.0"
+edition = "2024"
+description = "Gaukler in the browser"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+# only built for wasm32 (see src/lib.rs); on the host the crate is empty
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+gaukler = { package = "adventure", path = "..", default-features = false }
+wasm-bindgen = "0.2"
+console_error_panic_hook = "0.1"

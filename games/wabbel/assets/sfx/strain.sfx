@@ -1,0 +1,6 @@
+# strain – arm wrestling: low grinding groan of muscles and creaking table, ~1 s
+volume: 0.6
+layer: wave=saw    freq=68 to=88 attack=0.15 hold=0.55 decay=0.3 vibrato=5:0.06 lowpass=700 volume=0.45
+layer: wave=square duty=0.15 freq=69.5 to=90 attack=0.15 hold=0.55 decay=0.3 vibrato=6:0.05 lowpass=500 volume=0.25
+layer: wave=noise  freq=320 attack=0.15 hold=0.55 decay=0.3 lowpass=600 tremolo=11:0.6 volume=0.35     # grind
+layer: wave=saw    freq=95 to=130 delay=0.35 attack=0.05 hold=0.2 decay=0.2 vibrato=8:0.15 highpass=500 lowpass=2200 volume=0.15   # table creak

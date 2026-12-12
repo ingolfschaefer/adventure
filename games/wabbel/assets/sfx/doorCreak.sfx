@@ -1,0 +1,9 @@
+# doorCreak – a heavy door: latch clack, long wavering creak, soft bump at the end
+volume: 0.85
+layer: wave=square duty=0.3 freq=900 attack=0 decay=0.03 lowpass=3000 volume=0.3     # latch
+layer: wave=noise attack=0 decay=0.025 lowpass=3000 volume=0.3
+layer: wave=saw    freq=52 to=95 delay=0.08 attack=0.12 hold=0.75 decay=0.35 vibrato=3:0.22 highpass=320 lowpass=2000 volume=0.55
+layer: wave=square duty=0.07 freq=54 to=98 delay=0.08 attack=0.12 hold=0.75 decay=0.35 vibrato=3:0.22 highpass=600 lowpass=3000 volume=0.2
+layer: wave=saw    freq=150 to=110 delay=0.5 attack=0.08 decay=0.4 vibrato=9:0.1 highpass=600 lowpass=2500 volume=0.15   # upper squeal
+layer: wave=sine   freq=80 to=45 delay=1.3 attack=0 decay=0.2 volume=0.4                 # bump against the wall
+layer: wave=noise  delay=1.3 attack=0 decay=0.06 lowpass=900 volume=0.3

@@ -1,0 +1,8 @@
+# tableThump – two elbows thump down on the table (lighter than tableSlam)
+volume: 0.8
+layer: wave=sine     freq=125 to=65 attack=0 decay=0.13 volume=0.45
+layer: wave=noise    freq=5000 attack=0 decay=0.04 lowpass=1100 volume=0.35
+layer: wave=triangle freq=210 to=150 attack=0 decay=0.05 volume=0.2
+layer: wave=sine     freq=118 to=60 delay=0.08 attack=0 decay=0.13 volume=0.5
+layer: wave=noise    freq=5000 delay=0.08 attack=0 decay=0.045 lowpass=1000 volume=0.38
+layer: wave=triangle freq=200 to=140 delay=0.08 attack=0 decay=0.05 volume=0.22

@@ -1,0 +1,7 @@
+# pour – thick liquid jelly glugs into a mould; the pitch rises as it fills
+volume: 0.8
+layer: wave=noise attack=0.08 hold=0.7 decay=0.3 lowpass=1300 highpass=180 tremolo=9:0.6 volume=0.4      # pouring
+layer: wave=sine freq=340 to=820 attack=0.08 hold=0.7 decay=0.3 vibrato=9:0.08 tremolo=9:0.5 volume=0.2  # filling resonance
+layer: wave=sine freq=160 to=320 delay=0.1 attack=0.01 decay=0.12 vibrato=25:0.2 volume=0.25            # gloop
+layer: wave=sine freq=190 to=380 delay=0.45 attack=0.01 decay=0.12 vibrato=25:0.2 volume=0.2            # gloop
+layer: wave=sine freq=230 to=460 delay=0.85 attack=0.01 decay=0.12 vibrato=25:0.2 volume=0.18           # gloop

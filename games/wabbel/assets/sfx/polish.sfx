@@ -1,0 +1,8 @@
+# polish – squeaky rubbing (squeak-squeak) and a sparkling "ting" of shine
+volume: 1.2
+layer: wave=square duty=0.2 freq=1400 to=1750 attack=0.03 hold=0.06 decay=0.05 vibrato=24:0.04 lowpass=4000 volume=0.15
+layer: wave=noise  freq=5000 attack=0.03 hold=0.06 decay=0.05 highpass=1500 volume=0.12
+layer: wave=square duty=0.2 freq=1750 to=1350 delay=0.18 attack=0.03 hold=0.06 decay=0.05 vibrato=24:0.04 lowpass=4000 volume=0.15
+layer: wave=noise  freq=5000 delay=0.18 attack=0.03 hold=0.06 decay=0.05 highpass=1500 volume=0.12
+layer: wave=sine     freq=2093 arp=0,4,7,12,16,19,24:0.035 delay=0.38 attack=0 decay=0.5 tremolo=24:0.5 volume=0.25   # sparkle
+layer: wave=triangle freq=4186 delay=0.6 attack=0 decay=0.45 tremolo=16:0.4 volume=0.12                             # ting

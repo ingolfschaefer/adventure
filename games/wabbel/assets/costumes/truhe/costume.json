@@ -1,0 +1,39 @@
+{
+  "anchor": [
+    49,
+    33
+  ],
+  "fps": 8,
+  "animations": {
+    "stand_front": {
+      "sheet": "poses.png",
+      "frameSize": [
+        98,
+        34
+      ],
+      "frames": [
+        0
+      ]
+    },
+    "stand_right": {
+      "sheet": "poses.png",
+      "frameSize": [
+        98,
+        34
+      ],
+      "frames": [
+        1
+      ]
+    },
+    "stand_back": {
+      "sheet": "poses.png",
+      "frameSize": [
+        98,
+        34
+      ],
+      "frames": [
+        2
+      ]
+    }
+  }
+}

@@ -1,0 +1,64 @@
+# tavern.song – "Branle of the Crooked Tankard"
+# A lively Renaissance dance in D dorian for lute, shawm, recorder, bagpipe drone and drums.
+# Bars are 2/4 (4 eighth-note rows); form: Intro | A (8 bars) | B (8 bars) | A, looping to A.
+
+tempo: 132
+rows-per-beat: 2
+swing: 0.06
+volume: 0.75
+
+# plucked lute: triangle body + a short square "pick" transient (two layers)
+instrument lute:     wave=triangle decay=0.45 release=0.06 lowpass=3200 volume=0.42 pan=0.25
+instrument lute:     wave=square duty=0.3 decay=0.05 lowpass=2800 volume=0.08 pan=0.25
+# shawm / krummhorn: narrow, low-passed pulse
+instrument shawm:    wave=square duty=0.18 lowpass=2200 attack=0.025 release=0.07 vibrato=5.5:0.005 volume=0.2 pan=-0.1
+# recorder: sine with gentle vibrato
+instrument recorder: wave=sine attack=0.04 release=0.1 vibrato=5:0.007 volume=0.26 pan=0.35
+# bagpipe drone: dark saw
+instrument drone:    wave=saw lowpass=650 attack=0.12 release=0.25 volume=0.1 pan=-0.35
+# frame drum and Landsknecht side drum
+instrument drum:     drum=frame volume=0.55
+instrument tabor:    drum=snare volume=0.3 pan=0.15
+
+pattern I
+  drone: D3 -  -  -  | -  -  -  -
+  drone: A3 -  -  -  | -  -  -  -
+  drum:  X  .  x  x  | X  .  x  x
+  tabor: .  .  .  .  | .  .  x  x
+
+pattern A1
+  shawm: D5! -  F5 G5 | A5! -  G5 F5 | E5! -  C5 E5 | D5! -  A4 .
+  lute:  D3  A3 D4 A3 | F3  C4 F4 C4 | C3  G3 C4 G3 | D3  A3 D4 A3
+  drone: D3  -  -  -  | -   -  -  -  | -   -  -  -  | -   -  -  -
+  drone: A3  -  -  -  | -   -  -  -  | -   -  -  -  | -   -  -  -
+  drum:  X   .  x  x  | x   .  x  .  | X   .  x  x  | x   .  x  x
+  tabor: .   .  x  .  | .   .  x  .  | .   .  x  .  | .   .  x  x
+
+pattern A2
+  shawm: D5! -  F5 G5 | A5! B5 C6 A5 | G5! E5 F5 E5 | D5! -  -  .
+  lute:  D3  A3 D4 A3 | F3  C4 A3 C4 | C3  G3 E3 G3 | D3  A3 D3 .
+  drone: -   -  -  -  | -   -  -  -  | -   -  -  -  | -   -  -  -
+  drone: -   -  -  -  | -   -  -  -  | -   -  -  -  | -   -  -  -
+  drum:  X   .  x  x  | x   .  x  .  | X   .  x  x  | X   .  X  .
+  tabor: .   .  x  .  | .   .  x  .  | .   .  x  .  | x   x  x  .
+
+pattern B1
+  shawm:    C6! -  B5 A5 | B5! -  A5 G5 | A5! -  G5 F5 | E5! -  C5 .
+  recorder: E5  -  -  -  | D5  -  -  -  | C5  -  -  -  | G4  -  -  .
+  lute:     C3  G3 C4 G3 | G2  D3 G3 D3 | F3  C4 F4 C4 | C3  G3 C4 G3
+  drone:    -   -  -  -  | -   -  -  -  | -   -  -  -  | -   -  -  -
+  drone:    -   -  -  -  | -   -  -  -  | -   -  -  -  | -   -  -  -
+  drum:     X   .  x  x  | x   .  x  .  | X   .  x  x  | x   x  x  x
+  tabor:    .   .  x  .  | .   .  x  .  | .   .  x  .  | .   .  x  x
+
+pattern B2
+  shawm:    D5! E5 F5 G5 | A5! -  C6 A5 | G5! F5 E5 C5 | D5! -  -  .
+  recorder: F4  -  A4 -  | C5  -  -  -  | E5  -  C5 -  | A4  -  -  .
+  lute:     D3  A3 D4 A3 | F3  C4 F4 C4 | C3  G3 C4 E4 | D3  A3 D3 .
+  drone:    -   -  -  -  | -   -  -  -  | -   -  -  -  | -   -  -  -
+  drone:    -   -  -  -  | -   -  -  -  | -   -  -  -  | -   -  -  -
+  drum:     X   .  x  x  | x   .  x  .  | X   .  x  x  | X   .  X  .
+  tabor:    .   .  x  .  | .   .  x  .  | .   .  x  .  | x   x  X  .
+
+order: I A1 A2 B1 B2 A1 A2
+loop: 1                 # back to A1 (the drone retriggers there, so the loop is click-free)

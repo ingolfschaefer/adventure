@@ -1,0 +1,24 @@
+# jelly.song – wobbly corridor: soft gelatinous wobbles and squelches (very subtle)
+# Ambience loop of 12 s (generated layout). Beds are one-shot triggers lasting the
+# whole loop; their release tails (and those of late events) wrap seamlessly into the loop start.
+tempo: 120
+rows-per-beat: 4
+volume: 1
+
+# soft damp air
+instrument bed: wave=noise lowpass=200 tremolo=0.5:0.4 volume=0.06 attack=0.3 decay=0 sustain=1 sustain-time=11.7 release=1.5
+# wobble of the walls
+instrument wobble: wave=sine freq=110 attack=0.1 decay=0.8 vibrato=5:0.18 tremolo=5:0.4 volume=0.065
+# squelch
+instrument squelch: wave=noise freq=1200 attack=0.01 decay=0.15 lowpass=1200 tremolo=30:0.7 volume=0.045
+instrument squelch: wave=sine freq=180 to=300 attack=0.01 decay=0.12 vibrato=25:0.15 volume=0.035
+instrument blorp: wave=sine freq=90 to=200 attack=0.01 decay=0.25 vibrato=12:0.1 volume=0.055
+
+pattern A
+  bed    : x   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  wobble : -   -   -   -   -   -   -   -   | A2  -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   E2? -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   C3? -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  squelch: -   -   -   -   -   -   -   x   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   x   | -   -   -   -   -   -   -   -   | x   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   x   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   X   -   -   -   -
+  blorp  : -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   G2  | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | D3? -   -   -   -   -   -   -
+
+order: A
+loop: 0

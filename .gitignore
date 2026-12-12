@@ -1,0 +1,5 @@
+/target
+games/*/saves/
+.DS_Store
+/web/build
+/web/dist

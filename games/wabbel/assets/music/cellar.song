@@ -1,0 +1,46 @@
+# cellar.song – "Lament over an Empty Barrel" (brew cellar, home of the gloomy poet)
+# A slow, melancholic portative organ piece in A Aeolian over the descending
+# lament bass A–G–F–E, played three times with a sadder melody each time.
+# Bars are 4/4 (8 eighth-note rows). Form: ground x3 (4 bars each), looping.
+# Sharps are written as flats (Ab = G#) because `#` starts a comment.
+
+tempo: 72
+rows-per-beat: 2
+volume: 0.8
+
+# portative organ: hollow square "pipe" + a 4' sine flute, with a little bellows wobble
+instrument organ:  wave=square duty=0.5 lowpass=1600 attack=0.04 release=0.15 tremolo=4.5:0.08 volume=0.1 pan=-0.1
+instrument organ:  wave=sine octave=1 attack=0.05 release=0.15 tremolo=4.5:0.08 volume=0.05 pan=-0.1
+# softer chord pipes
+instrument chord:  wave=square duty=0.5 lowpass=850 attack=0.08 release=0.25 volume=0.06 pan=0.2
+instrument chord:  wave=sine attack=0.08 release=0.25 volume=0.05 pan=0.2
+# low regal for the lament bass
+instrument bass:   wave=triangle attack=0.06 release=0.3 volume=0.2
+instrument bass:   wave=square duty=0.5 lowpass=380 attack=0.06 release=0.3 volume=0.06
+# a high flute stop that joins on the third time round
+instrument flute:  wave=sine attack=0.2 release=0.4 vibrato=4.5:0.006 volume=0.08 pan=0.35
+
+# --- first time: sparse sighs ---
+pattern V1
+  organ: .  .  E5 -  -  -  D5 C5 | D5 -  -  -  B4 -  -  -  | C5 -  -  -  A4 -  -  -  | B4 -  -  -  Ab4 - -  .
+  chord: E4 -  -  -  -  -  -  -  | D4 -  -  -  -  -  -  -  | C4 -  -  -  -  -  -  -  | B3 -  -  -  -   - -  -
+  chord: C4 -  -  -  -  -  -  -  | B3 -  -  -  -  -  -  -  | A3 -  -  -  -  -  -  -  | Ab3 - -  -  -   - -  -
+  bass:  A2 -  -  -  -  -  -  -  | G2 -  -  -  -  -  -  -  | F2 -  -  -  -  -  -  -  | E2 -  -  -  -   - -  -
+
+# --- second time: the melody climbs and falls ---
+pattern V2
+  organ: A5 -  -  -  G5 -  E5 -  | G5 -  -  -  F5 -  D5 -  | F5 -  E5 -  D5 -  C5 -  | B4 -  -  -  -  -  .  .
+  chord: E4 -  -  -  -  -  -  -  | D4 -  -  -  -  -  -  -  | C4 -  -  -  -  -  -  -  | B3 -  -  -  -  -  -  -
+  chord: C4 -  -  -  -  -  -  -  | B3 -  -  -  -  -  -  -  | A3 -  -  -  -  -  -  -  | Ab3 - -  -  -  -  -  -
+  bass:  A2 -  -  -  -  -  -  -  | G2 -  -  -  -  -  -  -  | F2 -  -  -  -  -  -  -  | E2 -  -  -  -  -  -  -
+
+# --- third time: a falling sequence of sighs under a high flute ---
+pattern V3
+  organ: C5 -  B4 -  C5 -  A4 -  | B4 -  A4 -  B4 -  G4 -  | A4 -  G4 -  A4 -  F4 -  | Ab4 - -  -  B4 -  -  .
+  flute: E5 -  -  -  -  -  -  -  | D5 -  -  -  -  -  -  -  | C5 -  -  -  -  -  -  -  | B4  -  -  -  -  -  .  .
+  chord: E4 -  -  -  -  -  -  -  | D4 -  -  -  -  -  -  -  | C4 -  -  -  -  -  -  -  | B3  -  -  -  -  -  -  -
+  chord: C4 -  -  -  -  -  -  -  | B3 -  -  -  -  -  -  -  | A3 -  -  -  -  -  -  -  | Ab3 -  -  -  -  -  -  -
+  bass:  A2 -  -  -  -  -  -  -  | G2 -  -  -  -  -  -  -  | F2 -  -  -  -  -  -  -  | E2  -  -  -  -  -  -  -
+
+order: V1 V2 V3
+loop: 0

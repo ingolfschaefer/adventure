@@ -1,0 +1,3 @@
+# soft – Elowen's very light, soft steps
+layer: wave=noise freq=5000 attack=0.008 decay=0.04 lowpass=1200 volume=0.18
+layer: wave=sine  freq=130 to=95 attack=0.005 decay=0.03 volume=0.06

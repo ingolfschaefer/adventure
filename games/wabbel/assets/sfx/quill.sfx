@@ -1,0 +1,7 @@
+# quill – a quill scratches three strokes and a dot
+volume: 0.85
+layer: wave=noise freq=5000 attack=0.01 hold=0.08 decay=0.04 highpass=2800 tremolo=13:0.6 volume=0.35
+layer: wave=noise freq=6000 delay=0.17 attack=0.01 hold=0.05 decay=0.04 highpass=3000 volume=0.32
+layer: wave=noise freq=4500 delay=0.3 attack=0.01 hold=0.12 decay=0.05 highpass=2800 tremolo=19:0.7 volume=0.35
+layer: wave=noise freq=7000 delay=0.58 attack=0 decay=0.02 highpass=2000 volume=0.3     # dot
+layer: wave=triangle freq=600 to=400 delay=0.58 attack=0 decay=0.02 volume=0.1

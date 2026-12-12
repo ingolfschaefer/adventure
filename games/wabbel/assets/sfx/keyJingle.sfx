@@ -1,0 +1,13 @@
+# keyJingle – a big iron key on a ring jingles: clunk, then bright metal tinks
+volume: 1.0
+layer: wave=square duty=0.3 freq=420 to=360 attack=0 decay=0.06 lowpass=2500 volume=0.25   # key clunk
+layer: wave=sine  freq=2480 attack=0 decay=0.14 volume=0.2
+layer: wave=sine  freq=6840 attack=0 decay=0.05 volume=0.08
+layer: wave=sine  freq=3150 delay=0.07 attack=0 decay=0.12 volume=0.18
+layer: wave=sine  freq=8690 delay=0.07 attack=0 decay=0.04 volume=0.06
+layer: wave=sine  freq=2790 delay=0.15 attack=0 decay=0.14 volume=0.2
+layer: wave=sine  freq=3720 delay=0.21 attack=0 decay=0.1 volume=0.15
+layer: wave=sine  freq=2600 delay=0.3 attack=0 decay=0.16 volume=0.17
+layer: wave=sine  freq=3400 delay=0.37 attack=0 decay=0.12 volume=0.12
+layer: wave=sine  freq=2950 delay=0.47 attack=0 decay=0.18 volume=0.1
+layer: wave=noise freq=12000 attack=0 decay=0.5 highpass=5000 tremolo=19:0.9 volume=0.1   # shimmer of the ring

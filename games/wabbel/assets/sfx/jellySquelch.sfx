@@ -1,0 +1,5 @@
+# jellySquelch – Wabbel's "footstep": a short wet squelch
+volume: 0.8
+layer: wave=noise freq=1500 attack=0.005 decay=0.11 lowpass=1400 tremolo=35:0.7 volume=0.35
+layer: wave=sine  freq=150 to=300 attack=0.005 decay=0.1 vibrato=30:0.15 volume=0.3
+layer: wave=noise freq=6000 delay=0.04 attack=0 decay=0.03 highpass=2500 volume=0.08    # wet tick

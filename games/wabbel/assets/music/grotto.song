@@ -1,0 +1,52 @@
+# grotto.song – "Meditation of the Great Mushroom" (mushroom grotto)
+# Slow, spherical and dreamy: D Dorian, no drums. A breathy recorder with a cave echo
+# floats over soft breathing pads and a sine bass; glowing spores chime high above.
+# Bars are 4/4 (8 eighth-note rows). Form: A (8 bars: Dm C G Am Dm) | B (4 bars: F Em G Asus4).
+# The echo is a second, delayed and panned layer of the same instrument.
+
+tempo: 66
+rows-per-beat: 2
+volume: 0.8
+
+# recorder with a breath of noise, plus a delayed echo on the other side
+instrument recorder: wave=sine noise=0.03 lowpass=4000 attack=0.15 release=0.5 vibrato=4.5:0.012 volume=0.19 pan=-0.2
+instrument recorder: wave=sine delay=0.42 attack=0.2 release=0.6 vibrato=4.5:0.012 volume=0.07 pan=0.5
+# soft breathing pad: warm triangle + a shimmering sine an octave up
+instrument pad:      wave=triangle lowpass=900 attack=0.9 release=1.3 tremolo=0.25:0.25 volume=0.07
+instrument pad:      wave=sine octave=1 attack=1.2 release=1.3 vibrato=5:0.003 volume=0.022
+# deep sine bass
+instrument bass:     wave=sine attack=0.5 release=1.2 volume=0.2
+# glowing spores: bell-like sines with a long decay and an echo
+instrument bell:     wave=sine decay=2.4 release=0.2 volume=0.09 pan=0.4
+instrument bell:     wave=sine octave=1 decay=0.8 release=0.1 volume=0.02 pan=0.4
+instrument bell:     wave=sine delay=0.55 decay=2.0 release=0.2 volume=0.035 pan=-0.5
+
+# --- A: bars 1-4 (Dm Dm9 C C) ---
+pattern A1
+  recorder: .  .  .  .  A4 -  -  -  | D5 -  -  -  -  -  E5 -  | C5 -  -  -  -  -  -  -  | .  .  G4 -  A4 -  B4 -
+  pad:      A3 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | G3 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -
+  pad:      D4 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | C4 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -
+  pad:      F4 -  -  -  -  -  -  -  | E4 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -
+  bass:     D2 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | C2 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -
+  bell:     D6 -  -  -  -  -  -  -  | .  .  .  .  A5 -  -  -  | .  .  .  .  E6 -  -  -  | G5 -  -  -  -  -  -  -
+
+# --- A: bars 5-8 (G G Am Dm) ---
+pattern A2
+  recorder: D5 -  -  -  -  -  -  -  | B4 -  -  -  C5 -  B4 -  | A4 -  -  -  -  -  -  -  | -  -  -  -  .  .  .  .
+  pad:      -  -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | A3 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -
+  pad:      B3 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | C4 -  -  -  -  -  -  -  | D4 -  -  -  -  -  -  -
+  pad:      D4 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | E4 -  -  -  -  -  -  -  | F4 -  -  -  -  -  -  -
+  bass:     G2 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | A2 -  -  -  -  -  -  -  | D2 -  -  -  -  -  -  -
+  bell:     .  .  .  .  B5 -  -  -  | D6 -  -  -  -  -  -  -  | .  .  .  .  E6 -  -  -  | A5 -  -  -  F5 -  D6 -
+
+# --- B: bars 9-12 (F Em G Asus4) ---
+pattern B
+  recorder: C5 -  -  -  A4 -  -  -  | B4 -  -  -  G4 -  -  -  | D5 -  -  -  B4 -  D5 -  | E5 -  -  -  D5 -  -  .
+  pad:      -  -  -  -  -  -  -  -  | G3 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | A3 -  -  -  -  -  -  -
+  pad:      C4 -  -  -  -  -  -  -  | B3 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | D4 -  -  -  -  -  -  -
+  pad:      -  -  -  -  -  -  -  -  | E4 -  -  -  -  -  -  -  | D4 -  -  -  -  -  -  -  | E4 -  -  -  -  -  -  -
+  bass:     F2 -  -  -  -  -  -  -  | E2 -  -  -  -  -  -  -  | G2 -  -  -  -  -  -  -  | A2 -  -  -  -  -  -  -
+  bell:     .  .  .  .  C6 -  -  -  | G5 -  -  -  -  -  -  -  | .  .  .  .  D6 -  -  -  | E6 -  -  -  A5 -  -  -
+
+order: A1 A2 B
+loop: 0

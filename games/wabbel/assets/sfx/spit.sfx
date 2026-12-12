@@ -1,0 +1,8 @@
+# spit – "ptooey!": plosive, wet whistle of the flying gob, splat
+volume: 0.85
+layer: wave=noise  freq=1500 attack=0 decay=0.03 lowpass=900 volume=0.45                 # p
+layer: wave=noise  freq=8000 delay=0.03 attack=0 decay=0.04 highpass=2500 volume=0.3      # t
+layer: wave=square duty=0.3 freq=520 to=880 delay=0.05 attack=0.01 decay=0.14 vibrato=30:0.06 lowpass=2000 volume=0.2   # ooey
+layer: wave=sine   freq=1400 to=600 delay=0.12 attack=0.02 decay=0.3 volume=0.15          # flight
+layer: wave=noise  freq=2200 delay=0.45 attack=0 decay=0.09 lowpass=1600 tremolo=40:0.6 volume=0.45   # splat
+layer: wave=sine   freq=180 to=70 delay=0.45 attack=0 decay=0.08 volume=0.35

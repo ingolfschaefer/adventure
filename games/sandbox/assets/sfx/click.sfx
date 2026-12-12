@@ -1,0 +1,3 @@
+# a small lock clicking open
+layer: wave=square duty=0.3 freq=1800 attack=0 decay=0.02 volume=0.4
+layer: wave=noise attack=0 decay=0.015 highpass=3000 volume=0.3

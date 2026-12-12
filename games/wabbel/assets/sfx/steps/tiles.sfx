@@ -1,0 +1,4 @@
+# tiles – a clacky step on glazed tiles
+layer: wave=square duty=0.5 freq=900 to=720 attack=0 decay=0.025 lowpass=3000 volume=0.15
+layer: wave=noise  freq=9000 attack=0 decay=0.02 highpass=1500 volume=0.22
+layer: wave=noise  freq=5000 attack=0 decay=0.04 lowpass=1200 volume=0.2

@@ -1,0 +1,36 @@
+# cellarEcho.song – brew cellar: hollow reverberant room tone, occasional distant drip
+# Ambience loop of 16 s (generated layout). Beds are one-shot triggers lasting the
+# whole loop; their release tails (and those of late events) wrap seamlessly into the loop start.
+tempo: 120
+rows-per-beat: 4
+volume: 1
+
+# hollow room tone
+instrument room: wave=noise highpass=60 lowpass=260 tremolo=0.125:0.3 volume=0.07 attack=0.3 decay=0 sustain=1 sustain-time=15.7 release=1.5
+# resonance of the vault
+instrument hollow: wave=noise highpass=170 lowpass=240 volume=0.06 attack=0.3 decay=0 sustain=1 sustain-time=15.7 release=1.5
+# (45*16 s whole cycles: coherent seam)
+instrument hum: wave=sine freq=45 volume=0.03 attack=0.01 decay=0 sustain=1 sustain-time=15.99 release=0.01
+instrument hum2: wave=sine freq=90 tremolo=0.25:0.5 volume=0.012 attack=0.01 decay=0 sustain=1 sustain-time=15.99 release=0.01
+# distant drip with long echo
+instrument drip: wave=sine freq=800 to=1400 attack=0 decay=0.06 lowpass=3000 volume=0.05
+instrument drip: wave=sine freq=800 to=1400 delay=0.3 attack=0 decay=0.06 lowpass=2200 volume=0.03 pan=-0.3
+instrument drip: wave=sine freq=800 to=1400 delay=0.6 attack=0 decay=0.06 lowpass=1600 volume=0.018 pan=0.3
+instrument drip: wave=sine freq=800 to=1400 delay=0.9 attack=0 decay=0.06 lowpass=1200 volume=0.01 pan=-0.2
+instrument drip: wave=sine freq=800 to=1400 delay=1.2 attack=0 decay=0.06 lowpass=900 volume=0.006
+# a barrel settling somewhere
+instrument barrel: wave=saw freq=60 to=85 attack=0.1 decay=0.7 vibrato=4:0.15 highpass=300 lowpass=1200 volume=0.025 pan=0.5
+instrument knock: wave=triangle freq=150 to=100 attack=0 decay=0.08 lowpass=800 volume=0.04 pan=-0.4
+instrument knock: wave=triangle freq=150 to=100 delay=0.3 attack=0 decay=0.08 lowpass=600 volume=0.015 pan=0.2
+
+pattern A
+  room  : x   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  hollow: x   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  hum   : x   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  hum2  : x   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  drip  : -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   G5  -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   E5? | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   A5  -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  barrel: -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   x   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  knock : -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   x   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+
+order: A
+loop: 0

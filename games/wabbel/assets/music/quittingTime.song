@@ -1,0 +1,45 @@
+# quittingTime.song – "Feierabend!" (a 312-year-old skeleton hears the end-of-shift bell)
+# A triumphant little fanfare in C (about 5.5 s): two brassy trumpets, sackbut, shawm,
+# drum roll and a cymbal crash. Because music always loops, it then settles into a light,
+# jaunty "off to the festival" walk (recorder + lute + soft drum) that loops quietly
+# until the dungeon theme takes over again.
+# Bars are 4/4 with 16th-note rows (16 rows per bar, `|` every beat).
+
+tempo: 132
+rows-per-beat: 4
+volume: 0.75
+
+# fanfare brass: bright, low-passed saws
+instrument trumpet:  wave=saw lowpass=2600 attack=0.015 release=0.07 vibrato=5.5:0.004 volume=0.2 pan=-0.2
+instrument trumpet2: wave=saw lowpass=2200 attack=0.015 release=0.07 vibrato=5:0.004 volume=0.15 pan=0.25
+instrument sackbut:  wave=saw lowpass=700 attack=0.02 release=0.08 volume=0.2
+instrument shawm:    wave=square duty=0.18 lowpass=2300 attack=0.03 release=0.1 volume=0.11 pan=0.1
+instrument snare:    drum=snare volume=0.18 pan=0.15
+instrument drum:     drum=frame volume=0.4
+instrument cymbal:   wave=noise decay=1.3 highpass=5000 lowpass=11000 volume=0.09
+# the walk home
+instrument recorder: wave=sine attack=0.04 release=0.1 vibrato=5:0.007 volume=0.14 pan=-0.2
+instrument lute:     wave=triangle decay=0.4 release=0.06 lowpass=2600 volume=0.2 pan=0.25
+instrument lute:     wave=square duty=0.3 decay=0.03 lowpass=2200 volume=0.04 pan=0.25
+instrument tap:      drum=frame decay=0.15 volume=0.18
+instrument tick:     drum=snare decay=0.07 volume=0.07
+
+# --- the fanfare (C | G7 | C) ---
+pattern F
+  trumpet:  G4! . G4 G4 | C5! - -  -  | G4 .  C5 .  | E5! - -  -  | D5! . D5 D5 | G5! - -  -  | F5 .  E5 .  | D5 .  E5 F5 | G5! - - - | - - - - | - - - - | - - . .
+  trumpet2: E4  . E4 E4 | G4  - -  -  | E4 .  G4 .  | C5  - -  -  | B4  . B4 B4 | D5  - -  -  | D5 .  C5 .  | B4 .  C5 D5 | E5  - - - | - - - - | - - - - | - - . .
+  sackbut:  C3  . C3 C3 | C3  - -  -  | C3 .  C3 .  | C3  - -  -  | G2  . G2 G2 | G2  - -  -  | G2 .  G2 .  | G2 .  G2 G2 | C3  - - - | - - - - | - - - - | - - . .
+  shawm:    .   . .  .  | .   . .  .  | .  .  .  .  | .   . .  .  | .   . .  .  | .   . .  .  | .  .  .  .  | .  .  .  .  | C5  - - - | - - - - | - - - - | - - . .
+  snare:    X   . x  x  | x   . .  .  | x  .  x  .  | x   . .  .  | X   . x  x  | x   . .  .  | x  x  x  x  | x  x  x  x  | X   . . . | . . . . | . . . . | . . . .
+  drum:     X   . .  .  | .   . .  .  | X  .  .  .  | .   . .  .  | X   . .  .  | .   . .  .  | X  .  .  .  | X  .  X  .  | X   . . . | . . . . | . . . . | . . . .
+  cymbal:   .   . .  .  | .   . .  .  | .  .  .  .  | .   . .  .  | .   . .  .  | .   . .  .  | .  .  .  .  | .  .  .  .  | X   - - - | - - - - | - - - - | - - - -
+
+# --- the walk to the festival (C F C G7), loops ---
+pattern W
+  recorder: E5 - - - | G5 - E5 - | C5 - - - | G4 - - - | A4 - - - | C5 - A4 - | F4 - - - | A4 - - - | G4 - - - | C5 - E5 - | G5 - - - | E5 - - - | F5 - E5 - | D5 - - - | B4 - C5 - | D5 - - -
+  lute:     C3 - - - | G3 - - - | G2 - - - | G3 - - - | F2 - - - | C3 - - - | A2 - - - | C3 - - - | C3 - - - | G3 - - - | E3 - - - | G3 - - - | G2 - - - | D3 - - - | B2 - - - | D3 - - -
+  tap:      x  . . . | .  . . . | x  . . . | .  . . . | x  . . . | .  . . . | x  . . . | .  . . . | x  . . . | .  . . . | x  . . . | .  . . . | x  . . . | .  . . . | x  . . . | .  . x .
+  tick:     .  . . . | x  . . . | .  . . . | x  . . . | .  . . . | x  . . . | .  . . . | x  . . . | .  . . . | x  . . . | .  . . . | x  . . . | .  . . . | x  . . . | .  . . . | x  . x x
+
+order: F W
+loop: 1

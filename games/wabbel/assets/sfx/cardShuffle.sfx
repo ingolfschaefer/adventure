@@ -1,0 +1,8 @@
+# cardShuffle – a riffle shuffle (fluttering cards) and the deck squared with two taps
+volume: 0.8
+layer: wave=noise attack=0.03 hold=0.32 decay=0.12 highpass=1800 lowpass=7000 tremolo=36:0.9 volume=0.45   # riffle
+layer: wave=noise freq=2500 attack=0.03 hold=0.3 decay=0.1 lowpass=1200 tremolo=36:0.7 volume=0.15        # body
+layer: wave=noise delay=0.56 attack=0 decay=0.03 lowpass=2500 volume=0.5                                     # tap
+layer: wave=triangle freq=240 to=180 delay=0.56 attack=0 decay=0.03 volume=0.2
+layer: wave=noise delay=0.66 attack=0 decay=0.035 lowpass=2200 volume=0.55                                   # tap
+layer: wave=triangle freq=220 to=160 delay=0.66 attack=0 decay=0.035 volume=0.22

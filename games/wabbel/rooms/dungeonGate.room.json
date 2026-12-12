@@ -1,0 +1,60 @@
+{
+  "size": [320, 160],
+  "walkAreas": [
+    {
+      "id": "path",
+      "outer": [[2, 130], [50, 124], [124, 118], [150, 104], [170, 104], [196, 118], [226, 126], [306, 126], [318, 132], [318, 158], [2, 158]],
+      "holes": []
+    }
+  ],
+  "scale": {
+    "far": {
+      "y": 104,
+      "scale": 0.5
+    },
+    "near": {
+      "y": 158,
+      "scale": 1.0
+    }
+  },
+  "objects": {
+    "stairsUp": {
+      "hotspot": [[0, 50], [48, 50], [48, 124], [0, 124]],
+      "walkTo": [32, 132],
+      "face": "left"
+    },
+    "tollSchedule": {
+      "hotspot": [[74, 62], [101, 62], [101, 96], [74, 96]],
+      "walkTo": [88, 124],
+      "face": "back"
+    },
+    "dungeonEntrance": {
+      "hotspot": [[126, 40], [192, 40], [192, 104], [126, 104]],
+      "walkTo": [160, 108],
+      "face": "back"
+    },
+    "tollBooth": {
+      "hotspot": [[226, 22], [306, 22], [306, 124], [226, 124]],
+      "walkTo": [232, 138],
+      "face": "right",
+      "pos": [232, 56]
+    }
+  },
+  "spawns": {
+    "fromMarket": {
+      "pos": [40, 136],
+      "face": "right"
+    },
+    "fromGuardRoom": {
+      "pos": [160, 110],
+      "face": "front"
+    },
+    "gnatz": {
+      "pos": [262, 138],
+      "face": "left"
+    }
+  },
+  "sounds": {
+    "footsteps": "gravel"
+  }
+}

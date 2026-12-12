@@ -1,0 +1,38 @@
+{
+  "anchor": [
+    8,
+    39
+  ],
+  "fps": 8,
+  "animations": {
+    "stand_right": {
+      "frames": [
+        "stand_right.png"
+      ]
+    },
+    "stand_front": {
+      "frames": [
+        "stand_front.png"
+      ]
+    },
+    "walk_right": {
+      "sheet": "walk_right.png",
+      "frameSize": [
+        16,
+        40
+      ],
+      "events": {
+        "1": "step",
+        "3": "step"
+      }
+    },
+    "talk_right": {
+      "sheet": "talk_right.png",
+      "frameSize": [
+        16,
+        40
+      ],
+      "fps": 6
+    }
+  }
+}

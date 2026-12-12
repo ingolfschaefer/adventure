@@ -1,0 +1,8 @@
+# spellFrost – frost spell: shimmering icy glissando falling down, frosty hiss, crystal tinkle at the end
+volume: 1.2
+layer: wave=sine   freq=3200 to=700 arp=0,7,12:0.03 attack=0.02 decay=0.95 tremolo=18:0.35 volume=0.32
+layer: wave=square duty=0.125 freq=1600 to=350 arp=0,12,7:0.04 attack=0.02 decay=0.9 lowpass=5000 volume=0.1
+layer: wave=noise  freq=14000 attack=0.1 decay=0.9 highpass=5000 tremolo=33:0.7 volume=0.18        # frost hiss
+layer: wave=sine   freq=4186 delay=0.85 attack=0 decay=0.3 volume=0.16                              # crystals
+layer: wave=sine   freq=5274 delay=0.92 attack=0 decay=0.25 volume=0.12
+layer: wave=sine   freq=3520 delay=1.0 attack=0 decay=0.3 volume=0.1

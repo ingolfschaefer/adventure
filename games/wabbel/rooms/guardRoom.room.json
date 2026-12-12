@@ -1,0 +1,80 @@
+{
+  "size": [320, 160],
+  "walkAreas": [
+    {
+      "id": "floor",
+      "outer": [[2, 122], [46, 118], [96, 118], [96, 126], [202, 126], [202, 118], [318, 118], [318, 158], [2, 158]],
+      "holes": []
+    }
+  ],
+  "scale": {
+    "far": {
+      "y": 118,
+      "scale": 0.92
+    },
+    "near": {
+      "y": 158,
+      "scale": 1.0
+    }
+  },
+  "objects": {
+    "stairsUp": {
+      "hotspot": [[0, 14], [44, 14], [44, 118], [0, 118]],
+      "walkTo": [28, 124],
+      "face": "left"
+    },
+    "shiftBell": {
+      "hotspot": [[62, 18], [87, 18], [87, 56], [62, 56]],
+      "walkTo": [76, 124],
+      "face": "back",
+      "pos": [50, 14]
+    },
+    "monsterSchedule": {
+      "hotspot": [[50, 60], [86, 60], [86, 94], [50, 94]],
+      "walkTo": [70, 124],
+      "face": "back"
+    },
+    "cardTable": {
+      "hotspot": [[118, 88], [200, 88], [200, 124], [118, 124]],
+      "walkTo": [160, 132],
+      "face": "back"
+    },
+    "cubeMould": {
+      "hotspot": [[140, 82], [154, 82], [154, 94], [140, 94]],
+      "walkTo": [150, 132],
+      "face": "back",
+      "pos": [142, 80]
+    },
+    "doorToCorridor": {
+      "hotspot": [[224, 46], [264, 46], [264, 116], [224, 116]],
+      "walkTo": [244, 122],
+      "face": "back"
+    },
+    "grottoPassage": {
+      "hotspot": [[288, 48], [320, 48], [320, 118], [288, 118]],
+      "walkTo": [302, 124],
+      "face": "right"
+    }
+  },
+  "spawns": {
+    "atTable": {
+      "pos": [214, 130],
+      "face": "left"
+    },
+    "fromGate": {
+      "pos": [36, 128],
+      "face": "right"
+    },
+    "fromCorridor": {
+      "pos": [244, 124],
+      "face": "front"
+    },
+    "fromGrotto": {
+      "pos": [296, 128],
+      "face": "left"
+    }
+  },
+  "sounds": {
+    "footsteps": "stone"
+  }
+}

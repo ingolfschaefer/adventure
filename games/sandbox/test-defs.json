@@ -1,0 +1,222 @@
+{
+  "game": {
+    "title": "Sandbox",
+    "startRoom": "street",
+    "startSpawn": "start",
+    "party": [
+      "elowen",
+      "florian",
+      "bruni"
+    ],
+    "verbs": [
+      {
+        "id": "walkTo",
+        "label": "Walk to",
+        "targets": 1,
+        "hidden": true
+      },
+      {
+        "id": "give",
+        "label": "Give",
+        "sentence": "Give {0} to {1}",
+        "targets": 2
+      },
+      {
+        "id": "pickUp",
+        "label": "Pick up",
+        "targets": 1
+      },
+      {
+        "id": "use",
+        "label": "Use",
+        "sentence": "Use {0} with {1}",
+        "targets": 3
+      },
+      {
+        "id": "open",
+        "label": "Open",
+        "targets": 1
+      },
+      {
+        "id": "lookAt",
+        "label": "Look at",
+        "targets": 1
+      },
+      {
+        "id": "push",
+        "label": "Push",
+        "targets": 1
+      },
+      {
+        "id": "close",
+        "label": "Close",
+        "targets": 1
+      },
+      {
+        "id": "talkTo",
+        "label": "Talk to",
+        "targets": 1
+      },
+      {
+        "id": "pull",
+        "label": "Pull",
+        "targets": 1
+      }
+    ],
+    "verbGrid": [
+      [
+        "give",
+        "pickUp",
+        "use"
+      ],
+      [
+        "open",
+        "lookAt",
+        "push"
+      ],
+      [
+        "close",
+        "talkTo",
+        "pull"
+      ]
+    ]
+  },
+  "rooms": [
+    {
+      "id": "street",
+      "name": "Sandbox Street",
+      "objects": [
+        {
+          "id": "shopDoor",
+          "name": "shop door",
+          "exit": {
+            "to": "shop",
+            "spawn": "door"
+          }
+        },
+        {
+          "id": "barrel",
+          "name": "barrel",
+          "state": "full",
+          "states": [
+            {
+              "id": "full",
+              "image": "objects/barrel.png",
+              "size": [
+                18,
+                22
+              ]
+            },
+            {
+              "id": "empty",
+              "image": "objects/barrelEmpty.png",
+              "size": [
+                18,
+                22
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sign",
+          "name": "sign"
+        },
+        {
+          "id": "eastExit",
+          "name": "to the east",
+          "exit": {
+            "to": "shop",
+            "spawn": "door"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "name": "Sandbox Shop",
+      "objects": [
+        {
+          "id": "door",
+          "name": "door",
+          "exit": {
+            "to": "street",
+            "spawn": "shopDoor"
+          }
+        },
+        {
+          "id": "counter",
+          "name": "counter"
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "id": "elowen",
+      "name": "Elowen",
+      "talkColor": "#a0d8ff",
+      "size": [
+        16,
+        40
+      ],
+      "startItems": [
+        "spellbook",
+        "gulden"
+      ],
+      "costume": "elowen"
+    },
+    {
+      "id": "florian",
+      "name": "Ser Florian",
+      "talkColor": "#ffe080",
+      "size": [
+        20,
+        46
+      ],
+      "startItems": [
+        "mace"
+      ]
+    },
+    {
+      "id": "bruni",
+      "name": "Bruni",
+      "talkColor": "#ff9070",
+      "size": [
+        22,
+        34
+      ],
+      "startItems": [
+        "tenFootPole"
+      ],
+      "costume": "bruni"
+    },
+    {
+      "id": "shopkeeper",
+      "name": "shopkeeper",
+      "talkColor": "#c0ffc0",
+      "startRoom": "shop",
+      "startPos": [
+        250,
+        120
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "spellbook",
+      "name": "spellbook"
+    },
+    {
+      "id": "gulden",
+      "name": "gulden"
+    },
+    {
+      "id": "mace",
+      "name": "mace"
+    },
+    {
+      "id": "tenFootPole",
+      "name": "ten-foot pole"
+    }
+  ]
+}

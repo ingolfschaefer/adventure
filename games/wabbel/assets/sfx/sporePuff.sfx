@@ -1,0 +1,5 @@
+# sporePuff – a soft puff of spores with a faint glittery dust trail
+volume: 0.8
+layer: wave=noise freq=3000 to=600 attack=0.02 decay=0.4 lowpass=1400 volume=0.5        # puff
+layer: wave=sine  freq=120 to=60 attack=0.005 decay=0.12 volume=0.25                     # soft pop
+layer: wave=noise freq=11000 delay=0.1 attack=0.1 decay=0.5 highpass=5000 tremolo=23:0.8 volume=0.07   # dust

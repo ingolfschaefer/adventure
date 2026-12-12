@@ -1,0 +1,73 @@
+{
+  "size": [400, 160],
+  "walkAreas": [
+    {
+      "id": "corridor",
+      "outer": [[4, 116], [280, 116], [280, 158], [2, 158]],
+      "holes": []
+    },
+    {
+      "id": "beyond",
+      "outer": [[270, 116], [396, 116], [398, 158], [270, 158]],
+      "holes": [],
+      "enabled": false
+    }
+  ],
+  "scale": {
+    "far": {
+      "y": 116,
+      "scale": 0.88
+    },
+    "near": {
+      "y": 158,
+      "scale": 1.0
+    }
+  },
+  "objects": {
+    "doorToGuardRoom": {
+      "hotspot": [[16, 26], [60, 26], [60, 112], [16, 112]],
+      "walkTo": [38, 120],
+      "face": "left"
+    },
+    "torch": {
+      "hotspot": [[100, 26], [116, 26], [116, 80], [100, 80]],
+      "walkTo": [108, 122],
+      "face": "back"
+    },
+    "floor": {
+      "hotspot": [[40, 128], [260, 128], [260, 158], [40, 158]],
+      "walkTo": [150, 140],
+      "face": "front"
+    },
+    "stairsDown": {
+      "hotspot": [[336, 32], [390, 32], [390, 114], [336, 114]],
+      "walkTo": [362, 118],
+      "face": "back"
+    }
+  },
+  "spawns": {
+    "fromGuardRoom": {
+      "pos": [40, 124],
+      "face": "right"
+    },
+    "fromCellar": {
+      "pos": [356, 124],
+      "face": "left"
+    },
+    "wabbel": {
+      "pos": [306, 142],
+      "face": "left"
+    },
+    "cubeDrop": {
+      "pos": [256, 140],
+      "face": "right"
+    },
+    "exitEast": {
+      "pos": [362, 118],
+      "face": "back"
+    }
+  },
+  "sounds": {
+    "footsteps": "wetStone"
+  }
+}

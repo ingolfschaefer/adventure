@@ -1,0 +1,70 @@
+# town.song – "Galliard of the Golden Pretzel" (market square & bakery)
+# A cheerful 3/4 Renaissance dance in G (Ionian, with a Mixolydian F in the B part)
+# for shawm, lute, recorder, frame drum and tabor.
+# Bars are 3/4 (6 eighth-note rows). Form: A A' B A' (8 bars each), looping to the start.
+# Sharps are written as flats (Gb = F#) because `#` starts a comment.
+
+tempo: 126
+rows-per-beat: 2
+swing: 0.04
+volume: 0.7
+
+# plucked lute: triangle body + a short square "pick" transient
+instrument lute:     wave=triangle decay=0.5 release=0.06 lowpass=3000 volume=0.36 pan=0.25
+instrument lute:     wave=square duty=0.3 decay=0.04 lowpass=2600 volume=0.06 pan=0.25
+# shawm: narrow, low-passed pulse
+instrument shawm:    wave=square duty=0.18 lowpass=2300 attack=0.025 release=0.08 vibrato=5.5:0.004 volume=0.19 pan=-0.15
+# recorder: sine with gentle vibrato
+instrument recorder: wave=sine attack=0.05 release=0.15 vibrato=5:0.007 volume=0.2 pan=0.35
+# frame drum and tabor
+instrument drum:     drum=frame volume=0.4
+instrument tabor:    drum=snare volume=0.16 pan=0.15
+
+# --- A: bars 1-4 (G C G D) ---
+pattern A1
+  shawm: G4! -  G4 A4 B4 -  | C5! -  B4 -  A4 -  | B4! -  G4 -  D5 -  | A4! -  -  -  .  .
+  lute:  G2  D3 G3 D3 B2 D3 | C3  G3 C4 G3 E3 G3 | G2  D3 G3 D3 B2 D3 | D3  A3 D4 A3 Gb3 A3
+  drum:  X   .  .  .  x  .  | X   .  .  .  x  .  | X   .  .  .  x  .  | X   .  x  x  X  .
+  tabor: .   .  x  .  x  x  | .   .  x  .  x  x  | .   .  x  .  x  x  | .   .  x  x  x  .
+
+# --- A: bars 5-8 (G C D G) ---
+pattern A2
+  shawm: G4! -  G4 A4 B4 -  | C5! -  E5 -  D5 C5 | A4! -  B4 A4 Gb4 - | G4! -  -  -  .  .
+  lute:  G2  D3 G3 D3 B2 D3 | C3  G3 C4 G3 E3 G3 | D3  A3 D4 A3 Gb3 A3 | G2  D3 G3 D3 G2 .
+  drum:  X   .  .  .  x  .  | X   .  .  .  x  .  | X   .  .  .  x  .  | X   .  x  .  X  .
+  tabor: .   .  x  .  x  x  | .   .  x  .  x  x  | .   .  x  .  x  x  | .   .  x  x  x  x
+
+# --- A' (ornamented) bars 1-4, recorder descant ---
+pattern C1
+  shawm:    G4! -  G4 A4 B4 C5 | E5! -  D5 C5 B4 A4 | B4! -  G4 A4 B4 D5 | A4! -  -  -  Gb4 A4
+  recorder: D5  -  -  -  -  -  | G5  -  -  -  -  -  | D5  -  -  -  -  -  | Gb5 -  -  -  -  -
+  lute:     G2  D3 G3 D3 B2 D3 | C3  G3 C4 G3 E3 G3 | G2  D3 G3 D3 B2 D3 | D3  A3 D4 A3 Gb3 A3
+  drum:     X   .  .  .  x  .  | X   .  .  .  x  .  | X   .  .  .  x  .  | X   .  x  x  X  .
+  tabor:    .   .  x  .  x  x  | .   .  x  .  x  x  | .   .  x  .  x  x  | .   .  x  x  x  .
+
+# --- A' bars 5-8 ---
+pattern C2
+  shawm:    G4! -  G4 A4 B4 C5 | E5! -  G5 -  E5 C5 | D5! -  C5 B4 A4 -  | G4! -  -  -  .  .
+  recorder: D5  -  -  -  -  -  | G5  -  -  -  -  -  | Gb5 -  -  -  -  -  | G5  -  -  -  .  .
+  lute:     G2  D3 G3 D3 B2 D3 | C3  G3 C4 G3 E3 G3 | D3  A3 D4 A3 Gb3 A3 | G2  D3 G3 D3 G2 .
+  drum:     X   .  .  .  x  .  | X   .  .  .  x  .  | X   .  .  .  x  .  | X   .  x  .  X  .
+  tabor:    .   .  x  .  x  x  | .   .  x  .  x  x  | .   .  x  .  x  x  | .   .  x  x  x  x
+
+# --- B: bars 1-4 (C G F G) – the bakery's Mixolydian F ---
+pattern B1
+  shawm:    E5! -  G5 -  E5 -  | D5! -  B4 -  G4 -  | F5! -  E5 -  D5 C5 | B4! -  -  -  .  .
+  recorder: C5  -  -  -  -  -  | B4  -  -  -  -  -  | A4  -  -  -  -  -  | G4  -  -  -  -  .
+  lute:     C3  G3 C4 G3 E3 G3 | G2  D3 G3 D3 B2 D3 | F2  C3 F3 C3 A2 C3 | G2  D3 G3 D3 B2 D3
+  drum:     X   .  x  .  x  .  | X   .  x  .  x  .  | X   .  x  .  x  .  | X   .  x  x  X  .
+  tabor:    .   x  .  x  .  x  | .   x  .  x  .  x  | .   x  .  x  .  x  | .   .  x  x  x  .
+
+# --- B: bars 5-8 (Em Am C D) – half cadence back into A' ---
+pattern B2
+  shawm:    G5! -  E5 -  B4 -  | C5! -  A4 -  E5 -  | G4! -  C5 -  E5 -  | D5! -  -  -  A4 -
+  recorder: B4  -  -  -  -  -  | A4  -  -  -  -  -  | E4  -  -  -  -  -  | Gb4 -  -  -  -  .
+  lute:     E3  B3 E4 B3 G3 B3 | A2  E3 A3 E3 C3 E3 | C3  G3 C4 G3 E3 G3 | D3  A3 D4 A3 Gb3 A3
+  drum:     X   .  x  .  x  .  | X   .  x  .  x  .  | X   .  x  .  x  .  | X   .  x  x  X  x
+  tabor:    .   x  .  x  .  x  | .   x  .  x  .  x  | .   x  .  x  .  x  | x   x  x  x  X  .
+
+order: A1 A2 C1 C2 B1 B2 C1 C2
+loop: 0

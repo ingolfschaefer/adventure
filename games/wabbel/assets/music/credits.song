@@ -1,0 +1,68 @@
+# credits.song – "Wabbel Must Go!" main theme (title & credits)
+# A warm, unhurried 3/4 setting of the town galliard tune in G: the recorder sings the
+# theme over lute and a soft viol, a bridge in E minor follows, and on the return the
+# shawm takes the tune while the recorder floats a descant above it.
+# Bars are 3/4 (6 eighth-note rows). Form: intro (2) | A (8) | B (8) | A' (8), looping to A.
+# Sharps are written as flats (Gb = F#) because `#` starts a comment.
+
+tempo: 100
+rows-per-beat: 2
+volume: 0.75
+
+instrument recorder: wave=sine noise=0.015 lowpass=5000 attack=0.06 release=0.2 vibrato=5:0.008 volume=0.21 pan=-0.15
+instrument shawm:    wave=square duty=0.18 lowpass=2200 attack=0.03 release=0.1 vibrato=5.5:0.004 volume=0.16 pan=-0.25
+instrument lute:     wave=triangle decay=0.7 release=0.08 lowpass=3000 volume=0.28 pan=0.25
+instrument lute:     wave=square duty=0.3 decay=0.04 lowpass=2500 volume=0.045 pan=0.25
+# viol: soft, slow-bowed saw
+instrument viol:     wave=saw lowpass=1000 attack=0.18 release=0.35 vibrato=5:0.004 volume=0.07 pan=0.4
+instrument drum:     drum=frame volume=0.3
+instrument tabor:    drum=snare decay=0.1 volume=0.09 pan=0.15
+
+# --- intro: lute alone (G D) ---
+pattern I
+  lute: G2 D3 G3 B3 G3 D3 | D3 A3 D4 Gb4 D4 . 
+  viol: D4 -  -  -  -  -  | -  -  -  -   -  .
+
+# --- A: the theme (G C G D) ---
+pattern A1
+  recorder: G4! -  G4 A4 B4 -  | C5! -  B4 -  A4 -  | B4! -  G4 -  D5 -  | A4! -  -  -  .  .
+  lute:     G2  D3 G3 B3 G3 D3 | C3  G3 C4 E4 C4 G3 | G2  D3 G3 B3 G3 D3 | D3  A3 D4 Gb4 D4 A3
+  viol:     B3  -  -  -  -  -  | C4  -  -  -  -  -  | D4  -  -  -  -  -  | -   -  -  -  -  -
+
+# --- A: (G C D G) ---
+pattern A2
+  recorder: G4! -  G4 A4 B4 -  | C5! -  E5 -  D5 C5 | A4! -  B4 A4 Gb4 - | G4! -  -  -  .  .
+  lute:     G2  D3 G3 B3 G3 D3 | C3  G3 C4 E4 C4 G3 | D3  A3 D4 Gb4 D4 A3 | G2 D3 G3 B3 G3 D3
+  viol:     B3  -  -  -  -  -  | C4  -  -  -  -  -  | C4  -  -  -  -   -  | B3 -  -  -  -  -
+
+# --- B: the bridge (Em C Am D) ---
+pattern B1
+  recorder: G4! -  B4 -  E5 -  | E5! -  D5 -  C5 -  | C5! -  B4 -  A4 -  | A4! -  -  -  -  -
+  lute:     E2  B2 E3 G3 E3 B2 | C3  G3 C4 E4 C4 G3 | A2  E3 A3 C4 A3 E3 | D3  A3 D4 Gb4 D4 A3
+  viol:     E4  -  -  -  -  -  | G4  -  -  -  -  -  | E4  -  -  -  -  -  | Gb4 -  -  -  -  -
+
+# --- B: (Em C Am D) – half cadence back to the theme ---
+pattern B2
+  recorder: G4! -  B4 -  E5 -  | G5! -  Gb5 - E5 -  | C5! -  E5 -  A4 -  | A4! -  -  -  Gb4 -
+  lute:     E2  B2 E3 G3 E3 B2 | C3  G3 C4 E4 C4 G3 | A2  E3 A3 C4 A3 E3 | D3  A3 D4 Gb4 D4 A3
+  viol:     G4  -  -  -  -  -  | -   -  -  -  -  -  | E4  -  -  -  -  -  | Gb4 -  -  -  -  .
+
+# --- A': shawm on the theme, recorder descant, soft drums ---
+pattern C1
+  shawm:    G4! -  G4 A4 B4 -  | C5! -  B4 -  A4 -  | B4! -  G4 -  D5 -  | A4! -  -  -  .  .
+  recorder: B4  -  B4 C5 D5 -  | E5  -  D5 -  C5 -  | D5  -  B4 -  G5 -  | Gb5 -  -  -  .  .
+  lute:     G2  D3 G3 B3 G3 D3 | C3  G3 C4 E4 C4 G3 | G2  D3 G3 B3 G3 D3 | D3  A3 D4 Gb4 D4 A3
+  viol:     D4  -  -  -  -  -  | E4  -  -  -  -  -  | D4  -  -  -  -  -  | -   -  -  -  -  -
+  drum:     X   .  .  .  x  .  | X   .  .  .  x  .  | X   .  .  .  x  .  | X   .  .  .  x  .
+  tabor:    .   .  x  .  x  .  | .   .  x  .  x  .  | .   .  x  .  x  .  | .   .  x  x  x  .
+
+pattern C2
+  shawm:    G4! -  G4 A4 B4 -  | C5! -  E5 -  D5 C5 | A4! -  B4 A4 Gb4 - | G4! -  -  -  .  .
+  recorder: B4  -  B4 C5 D5 -  | E5  -  G5 -  F5 E5 | Gb5 -  G5 Gb5 D5 - | B4  -  -  -  .  .
+  lute:     G2  D3 G3 B3 G3 D3 | C3  G3 C4 E4 C4 G3 | D3  A3 D4 Gb4 D4 A3 | G2 D3 G3 B3 G3 D3
+  viol:     D4  -  -  -  -  -  | E4  -  -  -  -  -  | C4  -  -  -  -   -  | B3 -  -  -  -  -
+  drum:     X   .  .  .  x  .  | X   .  .  .  x  .  | X   .  .  .  x   .  | X  .  .  .  X  .
+  tabor:    .   .  x  .  x  .  | .   .  x  .  x  .  | .   .  x  .  x   .  | .  .  x  x  x  x
+
+order: I A1 A2 B1 B2 C1 C2
+loop: 1

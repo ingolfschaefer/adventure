@@ -1,0 +1,4 @@
+# boots – Bruni's heavy boots: deep stomp with a heel click
+layer: wave=sine  freq=95 to=50 attack=0 decay=0.09 volume=0.34
+layer: wave=noise freq=5000 attack=0 decay=0.05 lowpass=1200 volume=0.3
+layer: wave=noise freq=10000 attack=0 decay=0.01 highpass=2000 volume=0.12

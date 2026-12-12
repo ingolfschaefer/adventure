@@ -1,0 +1,6 @@
+# bellBong.sfx – a small bronze bell: sine fundamental, triangle partial, noise strike.
+volume: 0.8
+layer: wave=sine     freq=220  decay=1.8 vibrato=4:0.01 volume=0.8
+layer: wave=triangle freq=440  decay=0.9 volume=0.4
+layer: wave=sine     freq=657  decay=0.5 volume=0.15 pan=0.3     # inharmonic partial
+layer: wave=noise    freq=4000 attack=0 decay=0.03 volume=0.3

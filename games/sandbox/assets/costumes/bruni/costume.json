@@ -1,0 +1,13 @@
+{
+  "anchor": [
+    11,
+    33
+  ],
+  "animations": {
+    "stand_right": {
+      "frames": [
+        "stand_right.png"
+      ]
+    }
+  }
+}

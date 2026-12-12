@@ -1,0 +1,10 @@
+# tableSlam – a fist slams the table: heavy thud, wood crack, tankards jump
+volume: 0.68
+layer: wave=sine     freq=105 to=40 attack=0 decay=0.32 volume=0.6        # thud
+layer: wave=triangle freq=200 to=115 attack=0 decay=0.11 volume=0.45      # wood
+layer: wave=noise    freq=6000 attack=0 decay=0.09 lowpass=1500 volume=0.5
+layer: wave=noise    freq=10000 attack=0 decay=0.015 highpass=2500 volume=0.2
+layer: wave=sine     freq=2350 delay=0.06 attack=0 decay=0.09 volume=0.12  # tankards rattle
+layer: wave=sine     freq=3110 delay=0.07 attack=0 decay=0.06 volume=0.08
+layer: wave=sine     freq=1980 delay=0.13 attack=0 decay=0.08 volume=0.1
+layer: wave=noise    freq=3000 delay=0.06 attack=0 decay=0.12 highpass=1500 tremolo=30:0.8 volume=0.1

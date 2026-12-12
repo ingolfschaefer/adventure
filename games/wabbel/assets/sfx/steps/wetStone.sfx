@@ -1,0 +1,4 @@
+# wetStone – a step on wet stone: tap plus a little splash
+layer: wave=noise freq=6000 attack=0 decay=0.035 lowpass=2000 volume=0.28
+layer: wave=noise freq=7000 delay=0.008 attack=0.003 decay=0.08 highpass=1500 lowpass=6000 tremolo=40:0.6 volume=0.16
+layer: wave=sine  freq=1100 to=1700 delay=0.02 attack=0 decay=0.03 volume=0.06

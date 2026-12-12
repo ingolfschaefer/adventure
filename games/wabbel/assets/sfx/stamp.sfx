@@ -1,0 +1,7 @@
+# stamp – an official stamp: little clack of the handle, then a deeply satisfying THUMP
+volume: 0.72
+layer: wave=square duty=0.3 freq=1100 attack=0 decay=0.015 lowpass=3500 volume=0.15      # handle clack
+layer: wave=sine     freq=130 to=48 delay=0.06 attack=0 decay=0.2 volume=0.7               # THUMP
+layer: wave=triangle freq=260 to=150 delay=0.06 attack=0 decay=0.07 volume=0.35
+layer: wave=noise    freq=4000 delay=0.06 attack=0 decay=0.06 lowpass=900 volume=0.5
+layer: wave=noise    freq=8000 delay=0.06 attack=0 decay=0.012 highpass=1500 volume=0.15

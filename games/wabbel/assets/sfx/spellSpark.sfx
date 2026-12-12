@@ -1,0 +1,8 @@
+# spellSpark – spark spell: crackly electric zap
+volume: 0.8
+layer: wave=square duty=0.5 freq=1800 to=180 attack=0 decay=0.3 lowpass=6000 volume=0.25        # zap sweep
+layer: wave=saw    freq=110 attack=0.005 decay=0.45 vibrato=45:0.35 lowpass=3000 volume=0.25    # buzz
+layer: wave=noise  freq=1600 attack=0 decay=0.5 highpass=800 tremolo=53:0.9 volume=0.35         # crackle
+layer: wave=noise  freq=15000 attack=0 decay=0.04 highpass=3000 volume=0.35                       # snap
+layer: wave=noise  freq=15000 delay=0.16 attack=0 decay=0.03 highpass=3000 volume=0.25            # snap
+layer: wave=noise  freq=15000 delay=0.29 attack=0 decay=0.03 highpass=3000 volume=0.2             # snap

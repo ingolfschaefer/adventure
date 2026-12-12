@@ -1,0 +1,69 @@
+# love.song – "Love at First Wobble" (two gelatinous cubes fall in love)
+# A sweet, wobbly, shamelessly cheesy 6/8 serenade in F (Ionian): a recorder with far too
+# much vibrato and tremolo, lute arpeggios, a jelly bass that wobbles in pitch and a
+# soft heartbeat. In B and on the reprise a second recorder joins in sugary thirds.
+# Bars are 6/8 (6 eighth-note rows, 3 rows per dotted-quarter beat).
+# Form: A (8 bars) | B (8 bars, duet) | A (duet), looping.
+
+tempo: 58
+rows-per-beat: 3
+volume: 0.75
+
+# lovesick recorders: lots of vibrato, a tremolo flutter
+instrument recorder:  wave=sine attack=0.06 release=0.22 vibrato=6:0.02 tremolo=5:0.2 volume=0.2 pan=-0.25
+instrument recorder2: wave=sine attack=0.08 release=0.25 vibrato=5.3:0.018 tremolo=4.3:0.2 volume=0.13 pan=0.3
+# lute arpeggios
+instrument lute:      wave=triangle decay=0.7 release=0.08 lowpass=2800 volume=0.26 pan=0.2
+instrument lute:      wave=square duty=0.3 decay=0.03 lowpass=2400 volume=0.04 pan=0.2
+# jelly bass: a sine that wobbles in pitch and swells
+instrument jelly:     wave=sine attack=0.03 decay=0.5 sustain=0.55 release=0.2 vibrato=3.5:0.025 volume=0.24
+# heartbeat
+instrument heart:     drum=frame decay=0.2 volume=0.16
+
+# --- A: bars 1-4 (F Dm Bb C) ---
+pattern A1
+  recorder: C5 -  F5 -  -  E5 | D5 -  -  A4 -  -  | Bb4 - D5 F5 -  D5 | C5 -  -  -  -  -
+  lute:     F3 C4 F4 A4 F4 C4 | D3 A3 D4 F4 D4 A3 | Bb2 F3 Bb3 D4 Bb3 F3 | C3 G3 C4 E4 C4 G3
+  jelly:    F2 -  -  C3 -  -  | D2 -  -  A2 -  -  | Bb1 -  -  F2 -  -  | C2 -  -  G2 -  -
+  heart:    X  x  .  .  .  .  | X  x  .  .  .  .  | X   x  .  .  .  .  | X  x  .  .  .  .
+
+# --- A: bars 5-8 (F Dm Gm-C7 F) ---
+pattern A2
+  recorder: C5 -  F5 -  -  E5 | D5 -  F5 A5 -  F5 | G5 -  -  E5 -  -  | F5 -  -  -  -  .
+  lute:     F3 C4 F4 A4 F4 C4 | D3 A3 D4 F4 D4 A3 | G2 D3 G3 C3 G3 Bb3 | F3 C4 F4 A4 F4 C4
+  jelly:    F2 -  -  C3 -  -  | D2 -  -  A2 -  -  | G2 -  -  C2 -  -  | F2 -  -  C2 -  -
+  heart:    X  x  .  .  .  .  | X  x  .  .  .  .  | X  x  .  .  .  .  | X  x  .  .  .  .
+
+# --- B: bars 9-12 (Bb F Gm C) – the duet ---
+pattern B1
+  recorder:  D5  -  -  F5 -  D5  | C5 -  -  A4 -  -  | Bb4 - A4 G4 -  Bb4 | A4 -  -  G4 -  -
+  recorder2: Bb4 -  -  D5 -  Bb4 | A4 -  -  F4 -  -  | G4  - F4 D4 -  G4  | F4 -  -  E4 -  -
+  lute:      Bb2 F3 Bb3 D4 Bb3 F3 | F3 C4 F4 A4 F4 C4 | G2 D3 G3 Bb3 G3 D3 | C3 G3 C4 E4 C4 G3
+  jelly:     Bb1 -  -  F2 -  -   | F2 -  -  C3 -  -  | G2 -  -  D2 -  -  | C2 -  -  G2 -  -
+  heart:     X   x  .  .  .  .   | X  x  .  .  .  .  | X  x  .  .  .  .  | X  x  .  .  .  .
+
+# --- B: bars 13-16 (Am Dm Gm C7) – yearning upwards, then the dominant ---
+pattern B2
+  recorder:  C5 -  -  E5 -  C5 | D5 -  -  F5 -  A5 | G5 -  -  D5 -  Bb4 | E5  -  -  -  -  .
+  recorder2: A4 -  -  C5 -  A4 | F4 -  -  A4 -  D5 | D5 -  -  Bb4 - G4  | Bb4 -  -  -  -  .
+  lute:      A2 E3 A3 C4 A3 E3 | D3 A3 D4 F4 D4 A3 | G2 D3 G3 Bb3 G3 D3 | C3 G3 Bb3 E4 Bb3 G3
+  jelly:     A2 -  -  E2 -  -  | D2 -  -  A2 -  -  | G2 -  -  D2 -  -  | C2 -  -  G2 -  -
+  heart:     X  x  .  .  .  .  | X  x  .  .  .  .  | X  x  .  .  .  X  | X  x  .  X  x  .
+
+# --- A reprise with the second recorder in thirds and sixths ---
+pattern A1h
+  recorder:  C5 -  F5 -  -  E5 | D5 -  -  A4 -  -  | Bb4 - D5 F5 -  D5 | C5 -  -  -  -  -
+  recorder2: A4 -  C5 -  -  -  | F4 -  -  -  -  -  | F4 - Bb4 D5 - Bb4 | E4 -  -  G4 -  -
+  lute:      F3 C4 F4 A4 F4 C4 | D3 A3 D4 F4 D4 A3 | Bb2 F3 Bb3 D4 Bb3 F3 | C3 G3 C4 E4 C4 G3
+  jelly:     F2 -  -  C3 -  -  | D2 -  -  A2 -  -  | Bb1 -  -  F2 -  -  | C2 -  -  G2 -  -
+  heart:     X  x  .  .  .  .  | X  x  .  .  .  .  | X   x  .  .  .  .  | X  x  .  .  .  .
+
+pattern A2h
+  recorder:  C5 -  F5 -  -  E5 | D5 -  F5 A5 -  F5 | G5 -  -  E5 -  -  | F5 -  -  -  -  .
+  recorder2: A4 -  C5 -  -  -  | A4 -  -  D5 -  A4 | Bb4 - -  G4 -  -  | A4 -  -  -  -  .
+  lute:      F3 C4 F4 A4 F4 C4 | D3 A3 D4 F4 D4 A3 | G2 D3 G3 C3 G3 Bb3 | F3 C4 F4 A4 F4 C4
+  jelly:     F2 -  -  C3 -  -  | D2 -  -  A2 -  -  | G2 -  -  C2 -  -  | F2 -  -  C2 -  -
+  heart:     X  x  .  .  .  .  | X  x  .  .  .  .  | X  x  .  .  .  .  | X  x  .  .  .  .
+
+order: A1 A2 B1 B2 A1h A2h
+loop: 0

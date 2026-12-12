@@ -1,0 +1,62 @@
+# portative.song – "Recitative for a Terrible Latin Poem" (the poet recites in the brew cellar)
+# Even slower and far too solemn: D Aeolian chords on a sobbing portative organ (vox humana
+# tremolo), a deep pedal, rising "meaningful" arpeggios and an overly dramatic kettledrum.
+# Loops while the poet declaims.
+# Bars are 4/4 with 16th-note rows (16 rows per bar, `|` every half bar).
+# Chords: Dm Gm Dm A | Bb Gm Asus4-A Dm.
+# Sharps are written as flats (Db = C#) because `#` starts a comment.
+
+tempo: 54
+rows-per-beat: 4
+volume: 0.8
+
+# melody: organ with a sobbing vox-humana tremolo
+instrument vox:    wave=square duty=0.5 lowpass=1500 attack=0.06 release=0.3 tremolo=5.5:0.25 volume=0.1 pan=-0.1
+instrument vox:    wave=sine octave=1 attack=0.06 release=0.3 tremolo=5.5:0.25 volume=0.045 pan=-0.1
+# chord pipes
+instrument chord:  wave=square duty=0.5 lowpass=800 attack=0.12 release=0.4 volume=0.05 pan=0.2
+instrument chord:  wave=sine attack=0.12 release=0.4 volume=0.05 pan=0.2
+# 16' pedal
+instrument pedal:  wave=triangle attack=0.1 release=0.5 volume=0.22
+instrument pedal:  wave=saw lowpass=300 attack=0.1 release=0.5 volume=0.05
+# kettledrum: a low, booming tom
+instrument timp:   drum=tom freq=95 to=78 decay=0.9 noise=0.05 volume=0.36
+
+# --- bars 1-2: Dm Gm ---
+pattern P1
+  vox:   A4 -  -  -  -  -  -  -  | D5 -  -  -  -  -  -  -  | D5 -  -  -  -  -  -  -  | -  -  -  -  C5 -  Bb4 -
+  chord: D4 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -  -  -  -  -  -  -   -
+  chord: A3 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | Bb3 - -  -  -  -  -  -  | -  -  -  -  -  -  -   -
+  chord: F3 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | G3 -  -  -  -  -  -  -  | -  -  -  -  -  -  -   -
+  pedal: D2 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | G2 -  -  -  -  -  -  -  | -  -  -  -  -  -  -   -
+  timp:  X  .  .  .  .  .  .  .  | .  .  .  .  .  .  .  .  | x  .  .  .  .  .  .  .  | .  .  .  .  .  .  .   .
+
+# --- bars 3-4: Dm A (the meaningful pause, then a rising arpeggio) ---
+pattern P2
+  vox:   A4 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | .  .  .  .  E4 -  -  -  | A4 -  -  -  Db5 - -  -
+  chord: D4 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | Db4 - -  -  -  -  -  -  | -  -  -  -  -  -  -  -
+  chord: A3 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | A3 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -
+  chord: F3 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | E3 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -
+  pedal: D2 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | A1 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -
+  timp:  .  .  .  .  .  .  .  .  | .  .  .  .  .  .  .  .  | X  .  .  .  .  .  .  .  | .  .  .  .  x  .  x  .
+
+# --- bars 5-6: Bb Gm (the sob) ---
+pattern P3
+  vox:   D5 -  -  -  -  -  -  -  | -  -  -  -  F5 -  -  -  | G5 -  -  -  -  -  -  -  | D5 -  -  -  Bb4 - -  -
+  chord: D4 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -  -  -  -  -   - -  -
+  chord: Bb3 - -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -  -  -  -  -   - -  -
+  chord: F3 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | G3 -  -  -  -  -  -  -  | -  -  -  -  -   - -  -
+  pedal: Bb1 - -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | G1 -  -  -  -  -  -  -  | -  -  -  -  -   - -  -
+  timp:  x  .  .  .  .  .  .  .  | .  .  .  .  .  .  .  .  | X  .  .  .  .  .  .  .  | .  .  .  .  .   . .  .
+
+# --- bars 7-8: Asus4 A | Dm – drum roll, grand cadence ---
+pattern P4
+  vox:   D5 -  -  -  -  -  -  -  | Db5 - -  -  -  -  -  -  | D5 -  -  -  -  -  -  -  | -  -  -  -  .  .  .  .
+  chord: D4 -  -  -  -  -  -  -  | Db4 - -  -  -  -  -  -  | D4 -  -  -  -  -  -  -  | -  -  -  -  -  -  .  .
+  chord: A3 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | -  -  -  -  -  -  .  .
+  chord: E3 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | F3 -  -  -  -  -  -  -  | -  -  -  -  -  -  .  .
+  pedal: A1 -  -  -  -  -  -  -  | -  -  -  -  -  -  -  -  | D2 -  -  -  -  -  -  -  | -  -  -  -  -  -  .  .
+  timp:  X  .  .  .  .  .  .  .  | x  x  x  x  x  x  x  x  | X  .  .  .  .  .  .  .  | .  .  .  .  .  .  .  .
+
+order: P1 P2 P3 P4
+loop: 0

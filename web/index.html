@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Gaukler – web prototype</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #111; }
+    body { display: flex; align-items: center; justify-content: center; }
+    canvas { outline: none; image-rendering: pixelated; }
+    #loading { color: #b5e35a; font: 16px monospace; }
+  </style>
+</head>
+<body>
+  <div id="loading">Loading…</div>
+  <script type="module">
+    import init from "./gaukler_web.js";
+    // init() returns once the engine is up (scripts loaded, music rendered)
+    init().then(() => document.getElementById("loading").remove(),
+      (e) => { document.getElementById("loading").textContent = `Error: ${e}`; });
+  </script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+# paperRip – paper torn in one go: a rough rising rip
+volume: 0.85
+layer: wave=noise freq=2200 to=9000 attack=0.015 hold=0.2 decay=0.12 highpass=900 tremolo=60:0.8 volume=0.5
+layer: wave=noise freq=900 to=2500 attack=0.015 hold=0.18 decay=0.1 lowpass=2000 tremolo=45:0.7 volume=0.3
+layer: wave=noise freq=10000 delay=0.3 attack=0 decay=0.06 highpass=3000 volume=0.3    # final tear

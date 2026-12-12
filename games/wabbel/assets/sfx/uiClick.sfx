@@ -1,0 +1,4 @@
+# uiClick – soft, short UI click
+volume: 0.6
+layer: wave=square duty=0.3 freq=1400 attack=0 decay=0.015 lowpass=4000 volume=0.25
+layer: wave=sine   freq=700 attack=0 decay=0.025 volume=0.25

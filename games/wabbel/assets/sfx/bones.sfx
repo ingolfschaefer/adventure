@@ -1,0 +1,14 @@
+# bones – a skeleton hand rattles and falls apart: hollow bone clacks, then a clattering heap
+volume: 1.3
+layer: wave=noise freq=4000 attack=0.02 decay=0.5 highpass=1200 lowpass=5000 tremolo=26:0.85 volume=0.15   # rattle bed
+layer: wave=square duty=0.5 freq=820  to=700 attack=0 decay=0.03 lowpass=3500 volume=0.3
+layer: wave=square duty=0.5 freq=1040 to=900 delay=0.07 attack=0 decay=0.03 lowpass=3500 volume=0.25
+layer: wave=square duty=0.5 freq=700  to=600 delay=0.12 attack=0 decay=0.03 lowpass=3500 volume=0.28
+layer: wave=square duty=0.5 freq=930  to=800 delay=0.2 attack=0 decay=0.03 lowpass=3500 volume=0.25
+layer: wave=triangle freq=1300 to=1100 delay=0.24 attack=0 decay=0.04 volume=0.35
+layer: wave=square duty=0.5 freq=610  to=520 delay=0.34 attack=0 decay=0.035 lowpass=3000 volume=0.3     # falls
+layer: wave=triangle freq=980 to=850 delay=0.42 attack=0 decay=0.04 volume=0.3
+layer: wave=square duty=0.5 freq=760  to=650 delay=0.47 attack=0 decay=0.03 lowpass=3000 volume=0.22
+layer: wave=triangle freq=1150 to=1000 delay=0.55 attack=0 decay=0.035 volume=0.22
+layer: wave=square duty=0.5 freq=680  to=600 delay=0.66 attack=0 decay=0.03 lowpass=3000 volume=0.15
+layer: wave=triangle freq=1400 to=1250 delay=0.74 attack=0 decay=0.03 volume=0.12                          # last finger

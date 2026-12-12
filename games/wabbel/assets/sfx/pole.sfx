@@ -1,0 +1,6 @@
+# pole – poking with a wooden pole: tap ... tap
+volume: 0.85
+layer: wave=triangle freq=330 to=210 attack=0 decay=0.06 volume=0.5
+layer: wave=noise    freq=6000 attack=0 decay=0.025 lowpass=2600 volume=0.45
+layer: wave=triangle freq=300 to=190 delay=0.2 attack=0 decay=0.06 volume=0.45
+layer: wave=noise    freq=6000 delay=0.2 attack=0 decay=0.025 lowpass=2400 volume=0.4

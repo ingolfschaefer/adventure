@@ -1,0 +1,16 @@
+{
+  // Editor support for the game scripts: engine/gaukler.d.ts declares the globals of engine/prelude.js.
+  // The games stay plain JavaScript; `checkJs` makes the editor (and `tsc -p .`) check them too.
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2023"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    // every script is an ES module of its own, as in the engine
+    "moduleDetection": "force",
+    "checkJs": true,
+    "strict": false,
+    "noEmit": true
+  },
+  "include": ["engine/gaukler.d.ts", "games/*/game.js", "games/*/scripts/**/*.js"]
+}

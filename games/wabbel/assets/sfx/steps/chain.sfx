@@ -1,0 +1,6 @@
+# chain – Florian's step with a chainmail jingle
+layer: wave=noise freq=6000 attack=0 decay=0.045 lowpass=1500 volume=0.28
+layer: wave=sine  freq=100 to=70 attack=0 decay=0.04 volume=0.2
+layer: wave=noise freq=12000 delay=0.012 attack=0.004 decay=0.1 highpass=5000 tremolo=55:0.9 volume=0.13   # mail rings
+layer: wave=sine  freq=3700 delay=0.015 attack=0 decay=0.04 volume=0.05
+layer: wave=sine  freq=5150 delay=0.04 attack=0 decay=0.04 volume=0.04

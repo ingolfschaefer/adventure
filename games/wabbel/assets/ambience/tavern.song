@@ -1,0 +1,47 @@
+# tavern.song – busy tavern: murmur, laughter, clinking tankards, crackling fire
+# Ambience loop of 16 s (generated layout). Beds are one-shot triggers lasting the
+# whole loop; their release tails (and those of late events) wrap seamlessly into the loop start.
+tempo: 120
+rows-per-beat: 4
+volume: 1
+
+# many conversations
+instrument murmur: wave=noise highpass=150 lowpass=700 tremolo=4.5:0.7 volume=0.1 pan=-0.2 attack=0.3 decay=0 sustain=1 sustain-time=15.7 release=1.5
+instrument murmur2: wave=noise freq=1100 lowpass=900 tremolo=3.25:0.6 volume=0.07 pan=0.25 attack=0.3 decay=0 sustain=1 sustain-time=15.7 release=1.5
+# fireplace (right)
+instrument fire: wave=noise freq=500 lowpass=300 tremolo=0.5:0.4 volume=0.05 pan=0.5 attack=0.3 decay=0 sustain=1 sustain-time=15.7 release=1.5
+# voices of the regulars
+instrument voice: wave=saw lowpass=500 attack=0.05 decay=0.1 sustain=0.7 release=0.12 vibrato=5:0.035 tremolo=5.5:0.55 volume=0.03
+# a hearty ha-ha-ha
+instrument laugh: wave=saw to=180 freq=240 attack=0.02 decay=0.7 tremolo=7:0.95 vibrato=7:0.04 lowpass=1100 volume=0.035
+# pewter tankards: cheers!
+instrument clinkA: wave=sine freq=2350 attack=0 decay=0.12 volume=0.04
+instrument clinkA: wave=sine freq=3300 attack=0 decay=0.06 volume=0.02
+instrument clinkA: wave=sine freq=2600 delay=0.04 attack=0 decay=0.1 volume=0.03
+instrument clinkA: wave=noise attack=0 decay=0.01 highpass=3000 volume=0.02
+instrument clinkB: wave=sine freq=2050 attack=0 decay=0.1 volume=0.035 pan=0.4
+instrument clinkB: wave=sine freq=2900 attack=0 decay=0.05 volume=0.02 pan=0.4
+# tankard set down on a table
+instrument thunk: wave=triangle freq=180 to=120 attack=0 decay=0.06 volume=0.05
+instrument thunk: wave=noise freq=4000 attack=0 decay=0.03 lowpass=1000 volume=0.04
+# fire crackles
+instrument crackle: wave=noise highpass=2000 lowpass=8000 attack=0 decay=0.008 volume=0.06 pan=0.5
+instrument pop: wave=noise freq=6000 lowpass=3000 attack=0 decay=0.02 volume=0.05 pan=0.5
+instrument pop: wave=sine freq=300 to=120 attack=0 decay=0.03 volume=0.03 pan=0.5
+
+pattern A
+  murmur : x   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  murmur2: x   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  fire   : x   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  voice  : -   -   -   -   -   E3? -   -   | -   .   E3? -   .   -   G3  -   | -   -   -   -   -   .   -   B2  | -   -   .   A3  -   -   -   -   | -   -   .   A2  -   .   -   -   | F3  -   -   -   -   -   .   -   | -   -   E3  -   -   -   .   -   | D3? -   -   -   .   -   -   -   | D3  -   .   -   -   -   -   -   | A2? -   -   -   -   .   -   -   | -   B2? -   -   -   -   -   .   | -   -   G3  -   .   -   F3  -   | .   -   -   -   -   -   B2  -   | -   -   -   -   -   .   -   -   | G2? -   -   -   -   .   -   -   | -   -   G2  -   -   -   .   -
+  voice  : -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   G3? | -   -   -   -   .   -   -   -   | -   -   -   -   -   -   -   -   | A3  -   -   -   -   -   .   -   | -   -   -   -   -   -   D3? -   | -   -   .   -   -   -   -   -   | -   -   -   G3? -   -   .   -   | -   -   -   -   -   -   -   -   | -   -   -   -   C3  -   -   -   | -   -   .   -   -   -   -   A2  | -   -   .   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   G2  -   -   -   -   -   | -   .   -   -   A2  -   .   -   | -   -   -   F3  -   -   .   -
+  laugh  : -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   E3  -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   A3? -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  clinkA : -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   x   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   X   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   x   -   -   | -   -   -   -   -   -   -   -
+  clinkB : -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | x   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   x   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  thunk  : -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   x   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   x   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   X   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   x   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  crackle: -   -   -   -   -   -   -   x   | -   x   -   -   -   -   -   -   | -   -   x   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | X   -   X   -   -   -   x   -   | -   -   -   -   -   -   -   X   | x   x   x   -   -   x   x   x   | -   -   -   x   -   -   -   -   | -   -   x   -   X   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   X   x   -   | -   X   -   x   -   -   -   x   | X   -   x   x   -   -   -   -   | -   -   -   -   -   -   -   -   | -   x   -   -   -   -   -   -
+  crackle: -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   x   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   x   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  pop    : -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   x   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   x   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+
+order: A
+loop: 0

@@ -1,0 +1,6 @@
+# paperBag – a paper bag crinkles: grainy crackles in a few bursts
+volume: 0.85
+layer: wave=noise freq=2500 attack=0.01 hold=0.05 decay=0.12 highpass=900 lowpass=6000 tremolo=48:0.95 volume=0.5
+layer: wave=noise freq=3300 delay=0.18 attack=0.01 hold=0.08 decay=0.14 highpass=900 lowpass=6000 tremolo=55:0.95 volume=0.45
+layer: wave=noise freq=2200 delay=0.4 attack=0.01 hold=0.04 decay=0.12 highpass=900 lowpass=5500 tremolo=42:0.95 volume=0.4
+layer: wave=noise freq=6000 attack=0.02 decay=0.55 highpass=3000 tremolo=31:0.8 volume=0.12

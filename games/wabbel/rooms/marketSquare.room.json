@@ -1,0 +1,139 @@
+{
+  "size": [480, 160],
+  "walkAreas": [
+    {
+      "id": "square",
+      "outer": [[4, 126], [18, 124], [24, 118], [58, 118], [62, 114], [186, 114], [318, 112], [352, 112], [436, 118], [476, 120], [478, 158], [2, 158]],
+      "holes": [
+        [[192, 116], [256, 116], [258, 125], [190, 125]],
+        [[148, 114], [186, 114], [186, 121], [148, 121]],
+        [[262, 112], [312, 112], [312, 124], [262, 124]]
+      ]
+    }
+  ],
+  "scale": {
+    "far": {
+      "y": 112,
+      "scale": 0.8
+    },
+    "near": {
+      "y": 158,
+      "scale": 1.0
+    }
+  },
+  "objects": {
+    "tavernDoor": {
+      "hotspot": [[16, 74], [56, 74], [56, 122], [16, 122]],
+      "walkTo": [36, 124],
+      "face": "back"
+    },
+    "townHall": {
+      "hotspot": [[60, 4], [165, 4], [165, 112], [60, 112]],
+      "walkTo": [112, 118],
+      "face": "back"
+    },
+    "noticeBoard": {
+      "hotspot": [[146, 70], [186, 70], [186, 118], [146, 118]],
+      "walkTo": [166, 124],
+      "face": "back"
+    },
+    "fountain": {
+      "hotspot": [[190, 98], [210, 64], [250, 64], [260, 100], [258, 116], [226, 124], [192, 118]],
+      "walkTo": [226, 130],
+      "face": "back",
+      "baseline": 124
+    },
+    "pillory": {
+      "hotspot": [[264, 78], [312, 78], [312, 122], [264, 122]],
+      "walkTo": [288, 128],
+      "face": "back"
+    },
+    "underbrewLane": {
+      "hotspot": [[320, 60], [350, 60], [350, 112], [320, 112]],
+      "walkTo": [336, 114],
+      "face": "back"
+    },
+    "stalls": {
+      "hotspot": [[356, 76], [432, 76], [432, 120], [356, 120]],
+      "walkTo": [394, 126],
+      "face": "back",
+      "pos": [352, 74],
+      "baseline": 120
+    },
+    "bakeryDoor": {
+      "hotspot": [[437, 76], [478, 76], [478, 124], [437, 124]],
+      "walkTo": [452, 124],
+      "face": "back"
+    },
+    "bunting": {
+      "hotspot": [[0, 0], [480, 0], [480, 24], [0, 24]],
+      "walkTo": [240, 130],
+      "face": "back",
+      "pos": [0, 0]
+    },
+    "beerBarrel": {
+      "hotspot": [[80, 84], [130, 84], [130, 126], [80, 126]],
+      "walkTo": [104, 130],
+      "face": "back",
+      "pos": [78, 82],
+      "baseline": 126
+    }
+  },
+  "spawns": {
+    "start": {
+      "pos": [200, 140],
+      "face": "front"
+    },
+    "pomp": {
+      "pos": [290, 136],
+      "face": "left"
+    },
+    "fromTavern": {
+      "pos": [40, 126],
+      "face": "right"
+    },
+    "fromBakery": {
+      "pos": [448, 126],
+      "face": "left"
+    },
+    "fromGate": {
+      "pos": [336, 118],
+      "face": "front"
+    },
+    "fest1": {
+      "pos": [140, 132],
+      "face": "right"
+    },
+    "fest2": {
+      "pos": [300, 148],
+      "face": "left"
+    },
+    "fest3": {
+      "pos": [330, 148],
+      "face": "left"
+    },
+    "fest4": {
+      "pos": [186, 140],
+      "face": "front"
+    },
+    "fest5": {
+      "pos": [80, 146],
+      "face": "right"
+    },
+    "fest6": {
+      "pos": [410, 132],
+      "face": "left"
+    }
+  },
+  "sounds": {
+    "footsteps": "cobbles"
+  },
+  "layers": [
+    {
+      "image": "objects/marketSquare/fountainFront.png",
+      "pos": [188, 96],
+      "baseline": 124,
+      "parallax": 1.0
+    }
+  ]
+}

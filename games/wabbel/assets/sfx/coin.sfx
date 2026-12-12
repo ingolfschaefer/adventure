@@ -1,0 +1,6 @@
+# coin – a gold coin is picked up: bright clink plus the classic two-note blip
+volume: 0.7
+layer: wave=square duty=0.25 freq=988 arp=0,5,5,5,5,5,5:0.06 attack=0 hold=0.05 decay=0.25 lowpass=6000 volume=0.32
+layer: wave=sine  freq=2637 attack=0 decay=0.2 volume=0.25
+layer: wave=sine  freq=3960 attack=0 decay=0.12 volume=0.14
+layer: wave=noise freq=9000 attack=0 decay=0.012 highpass=4000 volume=0.25

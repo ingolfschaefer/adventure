@@ -1,0 +1,27 @@
+# dripping.song – dungeon: water drips with echo, irregular
+# Ambience loop of 14 s (generated layout). Beds are one-shot triggers lasting the
+# whole loop; their release tails (and those of late events) wrap seamlessly into the loop start.
+tempo: 120
+rows-per-beat: 4
+volume: 1
+
+# damp room tone
+instrument room: wave=noise highpass=40 lowpass=180 volume=0.08 attack=0.3 decay=0 sustain=1 sustain-time=13.7 release=1.5
+# plip + three echoes
+instrument drip: wave=sine freq=900 to=1700 attack=0 decay=0.07 volume=0.13
+instrument drip: wave=sine freq=900 to=1700 delay=0.19 attack=0 decay=0.07 lowpass=2500 volume=0.05
+instrument drip: wave=sine freq=900 to=1700 delay=0.38 attack=0 decay=0.07 lowpass=1800 volume=0.025
+instrument drip: wave=sine freq=900 to=1700 delay=0.57 attack=0 decay=0.07 lowpass=1200 volume=0.012
+instrument drip: wave=noise octave=4 attack=0 decay=0.01 highpass=2000 volume=0.03
+# a farther drip, more echo
+instrument dripFar: wave=sine freq=900 to=1600 attack=0 decay=0.06 lowpass=2500 volume=0.06 pan=-0.5
+instrument dripFar: wave=sine freq=900 to=1600 delay=0.25 attack=0 decay=0.06 lowpass=1600 volume=0.03 pan=0.3
+instrument dripFar: wave=sine freq=900 to=1600 delay=0.5 attack=0 decay=0.06 lowpass=1200 volume=0.015 pan=-0.2
+
+pattern A
+  room   : x   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  drip   : -   -   -   -   -   A5? -   -   | -   -   -   -   -   -   -   C6  | -   -   -   -   -   -   -   -   | -   -   A5  -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   E6  -   -   D6? A5? -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | A5? -   -   -   -   -   -   -   | -   -   -   -   -   -   E6  -   | -   -   -   -   A5? -   -   -   | -   -   -   -   -   -   -   -   | -   -   D6? -   -   -   -   A5  | -   -   -   -   -   -   -   -
+  dripFar: -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   F5  -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   B5? -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   D6? -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+
+order: A
+loop: 0

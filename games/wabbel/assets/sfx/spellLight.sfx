@@ -1,0 +1,7 @@
+# spellLight – light spell: bright rising arpeggiated shimmer with a final chime
+volume: 1.2
+layer: wave=sine     freq=520 to=2080 arp=0,4,7,12:0.035 attack=0.05 decay=0.85 tremolo=16:0.3 volume=0.35
+layer: wave=triangle freq=1040 to=4160 arp=0,4,7,12:0.035 attack=0.08 decay=0.8 volume=0.15
+layer: wave=noise    freq=12000 attack=0.3 decay=0.5 highpass=6000 tremolo=21:0.7 volume=0.1     # glitter
+layer: wave=sine     freq=2093 delay=0.7 attack=0 decay=0.6 tremolo=12:0.3 volume=0.2            # chime
+layer: wave=sine     freq=3136 delay=0.7 attack=0 decay=0.45 volume=0.12

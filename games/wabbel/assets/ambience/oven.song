@@ -1,0 +1,27 @@
+# oven.song – bakery: the big oven roars low and crackles
+# Ambience loop of 12 s (generated layout). Beds are one-shot triggers lasting the
+# whole loop; their release tails (and those of late events) wrap seamlessly into the loop start.
+tempo: 120
+rows-per-beat: 4
+volume: 1
+
+# low roar of the fire
+instrument roar: wave=noise freq=300 lowpass=250 tremolo=0.25:0.3 volume=0.13 attack=0.3 decay=0 sustain=1 sustain-time=11.7 release=1.5
+instrument flame: wave=noise highpass=200 lowpass=900 tremolo=0.75:0.4 volume=0.05 attack=0.3 decay=0 sustain=1 sustain-time=11.7 release=1.5
+# wood crackling
+instrument crackle: wave=noise highpass=1800 lowpass=7000 attack=0 decay=0.01 volume=0.07
+instrument pop: wave=noise freq=6000 lowpass=2500 attack=0 decay=0.02 volume=0.06
+instrument pop: wave=sine freq=260 to=110 attack=0 decay=0.04 volume=0.04
+# sap hissing
+instrument hiss: wave=noise highpass=3000 attack=0.2 decay=0.8 volume=0.018
+
+pattern A
+  roar   : x - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - -
+  flame  : x - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - -
+  crackle: - - - - - - X - | x - - x x - - - | - - - - - - - - | - x - - - - - - | - - - - X - X - | - - - - - - X - | X X - - - X - x | - - - - - - - x | X - - - - x - x | - - - - - - - - | - - x - X x - - | X X - - - - x -
+  crackle: - - - - - - - - | - - - - x - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - x | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - -
+  pop    : - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - x - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - X | - - - - - - - - | - - - - - - - - | - - - - - - - -
+  hiss   : - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - x - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - - | - - - - - - - -
+
+order: A
+loop: 0

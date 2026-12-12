@@ -1,0 +1,29 @@
+# bubbling.song – mushroom grotto: slow bubbles in a pool, soft magical hum
+# Ambience loop of 12 s (generated layout). Beds are one-shot triggers lasting the
+# whole loop; their release tails (and those of late events) wrap seamlessly into the loop start.
+tempo: 120
+rows-per-beat: 4
+volume: 1
+
+# hum (55*12 s whole cycles, so the loop seam is phase-coherent)
+instrument hum: wave=sine freq=55 volume=0.05 attack=0.01 decay=0 sustain=1 sustain-time=11.99 release=0.01
+instrument hum5: wave=sine freq=82.5 volume=0.022 attack=0.01 decay=0 sustain=1 sustain-time=11.99 release=0.01
+instrument shimmer: wave=triangle freq=165 tremolo=0.5:0.7 volume=0.012 attack=0.01 decay=0 sustain=1 sustain-time=11.99 release=0.01
+# still water
+instrument pool: wave=noise lowpass=350 tremolo=0.25:0.3 volume=0.035 attack=0.3 decay=0 sustain=1 sustain-time=11.7 release=1.5
+# bloop
+instrument bubble: wave=sine freq=250 to=700 attack=0.005 decay=0.07 volume=0.1
+instrument bubble: wave=noise octave=5 attack=0 decay=0.008 highpass=2500 volume=0.015
+# big slow bubble
+instrument gloop: wave=sine freq=120 to=260 attack=0.01 decay=0.22 vibrato=12:0.08 volume=0.07
+
+pattern A
+  hum    : x   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  hum5   : x   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  shimmer: x   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  pool   : x   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  bubble : -   -   -   -   -   D4  -   E4? | -   -   -   -   -   -   -   -   | G3  -   -   -   -   -   -   -   | -   -   -   -   -   D4  -   -   | -   -   -   -   C4  -   -   -   | -   -   -   -   -   -   D4? -   | -   -   -   -   -   -   -   -   | -   -   -   -   D4? -   -   -   | -   -   -   -   -   G3? -   -   | -   -   -   -   -   -   -   C4? | -   -   -   -   -   -   -   -   | -   -   C4  -   A4? -   -   -
+  gloop  : -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   C3  -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   A2  -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+
+order: A
+loop: 0

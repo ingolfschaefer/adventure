@@ -1,0 +1,3 @@
+# gravel – a crunchy step on gravel
+layer: wave=noise freq=3200 attack=0.005 decay=0.11 highpass=700 lowpass=5000 tremolo=70:0.85 volume=0.32
+layer: wave=noise freq=4000 attack=0 decay=0.04 lowpass=900 volume=0.25

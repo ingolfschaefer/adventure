@@ -1,0 +1,11 @@
+# barrelTap – the tap is knocked into the first beer barrel: two wooden knocks, then a foamy gush with glugs
+volume: 0.8
+layer: wave=triangle freq=190 to=120 attack=0 decay=0.08 volume=0.7               # knock 1
+layer: wave=noise freq=3000 attack=0 decay=0.03 lowpass=1600 volume=0.45
+layer: wave=triangle freq=170 to=105 delay=0.15 attack=0 decay=0.09 volume=0.75   # knock 2 (harder)
+layer: wave=noise freq=2600 delay=0.15 attack=0 decay=0.035 lowpass=1500 volume=0.5
+layer: wave=noise delay=0.26 attack=0.03 decay=0.25 sustain=0.6 sustain-time=0.45 release=0.35 lowpass=2400 highpass=300 tremolo=14:0.5 volume=0.4   # gush
+layer: wave=noise freq=9000 delay=0.26 attack=0.01 decay=0.6 highpass=4000 tremolo=23:0.6 volume=0.12   # foam fizz
+layer: wave=sine freq=260 to=480 delay=0.32 attack=0.01 decay=0.12 vibrato=28:0.15 volume=0.18          # glug
+layer: wave=sine freq=300 to=560 delay=0.5 attack=0.01 decay=0.12 vibrato=28:0.15 volume=0.15           # glug
+layer: wave=sine freq=280 to=520 delay=0.7 attack=0.01 decay=0.12 vibrato=28:0.15 volume=0.12           # glug

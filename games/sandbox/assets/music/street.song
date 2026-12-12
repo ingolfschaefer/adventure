@@ -1,0 +1,17 @@
+# street.song – a slow recorder tune over a drone (sandbox)
+tempo: 96
+rows-per-beat: 2
+volume: 0.6
+instrument recorder: wave=sine attack=0.04 release=0.1 vibrato=5:0.007 volume=0.3
+instrument lute:     wave=triangle decay=0.5 release=0.06 lowpass=3000 volume=0.35
+instrument drone:    wave=saw lowpass=600 attack=0.2 release=0.3 volume=0.08
+pattern A
+  recorder: A4 -  C5 -  | D5 -  E5 -  | D5 -  C5 A4 | G4 -  -  -
+  lute:     A2 E3 A3 E3 | D3 A3 D4 A3 | F2 C3 F3 C3 | G2 D3 G3 D3
+  drone:    A2 -  -  -  | -  -  -  -  | -  -  -  -  | -  -  -  -
+pattern B
+  recorder: E5 -  D5 C5 | D5 -  C5 A4 | C5 -  B4 G4 | A4 -  -  .
+  lute:     C3 G3 C4 G3 | D3 A3 D4 A3 | E3 B3 E4 B3 | A2 E3 A3 E3
+  drone:    A2 -  -  -  | -  -  -  -  | -  -  -  -  | -  -  -  -
+order: A B
+loop: 0

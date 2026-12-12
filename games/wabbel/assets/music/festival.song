@@ -1,0 +1,99 @@
+# festival.song – "The Great Beer Festival" (finale)
+# A fast, stomping peasant dance in G Mixolydian (F natural): bagpipe chanter on the tune,
+# a buzzing hurdy-gurdy, bagpipe drones on G and D, oom-pah lute bass, stamping frame drum,
+# side drum and the whole town clapping along in the B part.
+# Bars are 4/4 (8 eighth-note rows). Form: intro | A | B | A (hurdy-gurdy doubles) | B,
+# looping back to the first A.
+
+tempo: 152
+rows-per-beat: 2
+swing: 0.05
+volume: 0.72
+
+# bagpipe chanter
+instrument pipe:   wave=square duty=0.2 lowpass=2800 attack=0.012 release=0.04 vibrato=6:0.003 volume=0.21 pan=-0.15
+# hurdy-gurdy: buzzy saw with a fast "trompette" flutter
+instrument hurdy:  wave=saw lowpass=1700 attack=0.03 release=0.06 tremolo=13:0.35 volume=0.13 pan=0.3
+# bagpipe drones on G and D
+instrument drone:  wave=saw lowpass=700 attack=0.12 release=0.25 volume=0.065 pan=-0.3
+# oom-pah lute bass
+instrument bass:   wave=triangle decay=0.3 release=0.05 lowpass=1800 volume=0.3 pan=0.1
+instrument bass:   wave=square duty=0.3 decay=0.03 lowpass=1500 volume=0.05 pan=0.1
+# stamping feet, side drum, clapping
+instrument stomp:  drum=frame volume=0.38
+instrument snare:  drum=snare volume=0.1 pan=0.2
+instrument clap:   drum=clap volume=0.16 pan=-0.25
+
+# --- intro: drones and stamping ---
+pattern I
+  drone: G2 -  -  -  -  -  -  -  | -  -  -  -  -  -  .  .
+  drone: D3 -  -  -  -  -  -  -  | -  -  -  -  -  -  .  .
+  bass:  G2 .  D3 .  G2 .  D3 .  | G2 .  D3 .  G2 .  D3 .
+  stomp: X  .  x  .  X  .  x  .  | X  .  x  .  X  x  X  .
+  snare: .  .  .  .  .  .  .  .  | x  x  x  x  x  x  X  .
+
+# --- A: bars 1-4 (G C G F) ---
+pattern A1
+  pipe:  D5! - B4 G4 D5! - B4 G4 | E5! - C5 G4 E5! - C5 G4 | D5! - B4 G4 B4 C5 D5 B4 | C5! - A4 F4 A4 - .  .
+  hurdy: B3  - -  -  -   - -  -  | C4  - -  -  -   - -  -  | B3  - -  -  -  -  -  -  | A3  - -  -  -  - .  .
+  drone: G2  - -  -  -   - -  -  | -   - -  -  -   - -  -  | -   - -  -  -  -  -  -  | -   - -  -  -  - -  -
+  drone: D3  - -  -  -   - -  -  | -   - -  -  -   - -  -  | -   - -  -  -  -  -  -  | -   - -  -  -  - -  -
+  bass:  G2  . D3 .  G2  . D3 .  | C3  . G2 .  C3  . G2 .  | G2  . D3 .  G2 .  D3 .  | F2  . C3 .  F2 . C3 .
+  stomp: X   . x  .  X   . x  .  | X   . x  .  X   . x  .  | X   . x  .  X  .  x  .  | X   . x  .  X  . X  X
+  snare: .   x .  x  .   x .  x  | .   x .  x  .   x .  x  | .   x .  x  .  x  .  x  | .   x .  x  x  x X  .
+
+# --- A: bars 5-8 (G C F G) ---
+pattern A2
+  pipe:  D5! - B4 G4 D5! - B4 G4 | E5! - C5 G4 E5! - G5 -  | F5! E5 D5 C5 A4 - C5 -  | B4! - G4 -  G4 - .  .
+  hurdy: B3  - -  -  -   - -  -  | C4  - -  -  -   - -  -  | A3  -  -  -  -  - -  -  | B3  - -  -  -  - .  .
+  drone: -   - -  -  -   - -  -  | -   - -  -  -   - -  -  | -   -  -  -  -  - -  -  | -   - -  -  -  - -  -
+  drone: -   - -  -  -   - -  -  | -   - -  -  -   - -  -  | -   -  -  -  -  - -  -  | -   - -  -  -  - -  -
+  bass:  G2  . D3 .  G2  . D3 .  | C3  . G2 .  C3  . G2 .  | F2  .  C3 .  F2 . C3 .  | G2  . D3 .  G2 . .  .
+  stomp: X   . x  .  X   . x  .  | X   . x  .  X   . x  .  | X   .  x  .  X  . x  .  | X   . x  .  X  . X  X
+  snare: .   x .  x  .   x .  x  | .   x .  x  .   x .  x  | .   x  .  x  .  x .  x  | x   x x  x  X  . X  .
+
+# --- A again, the hurdy-gurdy doubling the tune an octave below ---
+pattern A1b
+  pipe:  D5! - B4 G4 D5! - B4 G4 | E5! - C5 G4 E5! - C5 G4 | D5! - B4 G4 B4 C5 D5 B4 | C5! - A4 F4 A4 - .  .
+  hurdy: D4  - B3 G3 D4  - B3 G3 | E4  - C4 G3 E4  - C4 G3 | D4  - B3 G3 B3 C4 D4 B3 | C4  - A3 F3 A3 - .  .
+  drone: -   - -  -  -   - -  -  | -   - -  -  -   - -  -  | -   - -  -  -  -  -  -  | -   - -  -  -  - -  -
+  drone: -   - -  -  -   - -  -  | -   - -  -  -   - -  -  | -   - -  -  -  -  -  -  | -   - -  -  -  - -  -
+  bass:  G2  . D3 .  G2  . D3 .  | C3  . G2 .  C3  . G2 .  | G2  . D3 .  G2 .  D3 .  | F2  . C3 .  F2 . C3 .
+  stomp: X   . x  .  X   . x  .  | X   . x  .  X   . x  .  | X   . x  .  X  .  x  .  | X   . x  .  X  . X  X
+  snare: .   x .  x  .   x .  x  | .   x .  x  .   x .  x  | .   x .  x  .  x  .  x  | .   x .  x  x  x X  .
+  clap:  .   . X  .  .   . X  .  | .   . X  .  .   . X  .  | .   . X  .  .  .  X  .  | .   . X  .  .  . .  .
+
+pattern A2b
+  pipe:  D5! - B4 G4 D5! - B4 G4 | E5! - C5 G4 E5! - G5 -  | F5! E5 D5 C5 A4 - C5 -  | B4! - G4 -  G4 - .  .
+  hurdy: D4  - B3 G3 D4  - B3 G3 | E4  - C4 G3 E4  - G4 -  | F4  E4 D4 C4 A3 - C4 -  | B3  - G3 -  G3 - .  .
+  drone: -   - -  -  -   - -  -  | -   - -  -  -   - -  -  | -   -  -  -  -  - -  -  | -   - -  -  -  - -  -
+  drone: -   - -  -  -   - -  -  | -   - -  -  -   - -  -  | -   -  -  -  -  - -  -  | -   - -  -  -  - -  -
+  bass:  G2  . D3 .  G2  . D3 .  | C3  . G2 .  C3  . G2 .  | F2  .  C3 .  F2 . C3 .  | G2  . D3 .  G2 . .  .
+  stomp: X   . x  .  X   . x  .  | X   . x  .  X   . x  .  | X   .  x  .  X  . x  .  | X   . x  .  X  . X  X
+  snare: .   x .  x  .   x .  x  | .   x .  x  .   x .  x  | .   x  .  x  .  x .  x  | x   x x  x  X  . X  .
+  clap:  .   . X  .  .   . X  .  | .   . X  .  .   . X  .  | .   .  X  .  .  . X  .  | .   . X  .  .  . .  .
+
+# --- B: bars 9-12 (C G C Dm) – everybody claps ---
+pattern B1
+  pipe:  G5! - E5 C5 G5! - E5 C5 | F5! - D5 B4 D5 - B4 G4 | E5! - G5 E5 C5 - E5 -  | F5! - -  -  D5 - A4 -
+  hurdy: E4  - -  -  -   - -  -  | D4  - -  -  B3 - -  -  | C4  - -  -  E4 - -  -  | F4  - -  -  -  - -  -
+  drone: -   - -  -  -   - -  -  | -   - -  -  -  - -  -  | -   - -  -  -  - -  -  | -   - -  -  -  - -  -
+  drone: -   - -  -  -   - -  -  | -   - -  -  -  - -  -  | -   - -  -  -  - -  -  | -   - -  -  -  - -  -
+  bass:  C3  . G2 .  C3  . G2 .  | G2  . D3 .  G2 . D3 .  | C3  . G2 .  C3 . G2 .  | D3  . A2 .  D3 . A2 .
+  stomp: X   . x  .  X   . x  .  | X   . x  .  X  . x  .  | X   . x  .  X  . x  .  | X   . x  .  X  . x  .
+  snare: .   x .  x  .   x .  x  | .   x .  x  .  x .  x  | .   x .  x  .  x .  x  | .   x .  x  .  x x  x
+  clap:  .   . X  .  .   . X  .  | .   . X  .  .  . X  .  | .   . X  .  .  . X  .  | .   . X  .  .  . X  .
+
+# --- B: bars 13-16 (C F C G) ---
+pattern B2
+  pipe:  E5! - G5 -  E5 - C5 -  | F5! - A5 -  F5 - C5 -  | C5! D5 E5 F5 G5 - E5 -  | D5! - B4 -  G4 - .  .
+  hurdy: E4  - -  -  G4 - -  -  | A4  - -  -  F4 - -  -  | G4  -  -  -  E4 - -  -  | D4  - -  -  B3 - .  .
+  drone: -   - -  -  -  - -  -  | -   - -  -  -  - -  -  | -   -  -  -  -  - -  -  | -   - -  -  -  - -  -
+  drone: -   - -  -  -  - -  -  | -   - -  -  -  - -  -  | -   -  -  -  -  - -  -  | -   - -  -  -  - -  -
+  bass:  C3  . G2 .  C3 . G2 .  | F2  . C3 .  F2 . C3 .  | C3  .  G2 .  C3 . G2 .  | G2  . D3 .  G2 . D3 .
+  stomp: X   . x  .  X  . x  .  | X   . x  .  X  . x  .  | X   .  x  .  X  . x  .  | X   . x  .  X  . X  X
+  snare: .   x .  x  .  x .  x  | .   x .  x  .  x .  x  | .   x  .  x  .  x .  x  | x   x x  x  X  x X  x
+  clap:  .   . X  .  .  . X  .  | .   . X  .  .  . X  .  | .   .  X  .  .  . X  .  | X   . X  .  X  . X  .
+
+order: I A1 A2 B1 B2 A1b A2b B1 B2
+loop: 1

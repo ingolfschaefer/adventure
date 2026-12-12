@@ -1,0 +1,8 @@
+# hatchClose – a wooden hatch slams shut and bounces once
+volume: 0.68
+layer: wave=sine     freq=95 to=42 attack=0 decay=0.28 volume=0.6          # thud
+layer: wave=triangle freq=230 to=140 attack=0 decay=0.09 volume=0.45       # wood
+layer: wave=noise    freq=5000 attack=0 decay=0.1 lowpass=1300 volume=0.5
+layer: wave=noise    freq=8000 attack=0 decay=0.02 highpass=2000 volume=0.15  # crack
+layer: wave=triangle freq=200 to=130 delay=0.11 attack=0 decay=0.05 volume=0.2   # bounce
+layer: wave=noise    delay=0.11 attack=0 decay=0.04 lowpass=1200 volume=0.18

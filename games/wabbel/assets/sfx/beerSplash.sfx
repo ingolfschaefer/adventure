@@ -1,0 +1,11 @@
+# beerSplash – beer sloshes through a skeleton's ribs: splash, rib clacks, droplets plinking down
+volume: 1.2
+layer: wave=noise attack=0.01 decay=0.45 lowpass=2500 highpass=250 tremolo=22:0.6 volume=0.55   # splash body
+layer: wave=noise freq=6000 attack=0 decay=0.15 highpass=2000 volume=0.22                         # spray
+layer: wave=square duty=0.3 freq=1250 to=1100 delay=0.04 attack=0 decay=0.025 lowpass=4000 volume=0.15   # rib clack
+layer: wave=square duty=0.3 freq=1050 to=950 delay=0.1 attack=0 decay=0.025 lowpass=4000 volume=0.12     # rib clack
+layer: wave=sine freq=900 to=1600 delay=0.16 attack=0 decay=0.05 volume=0.28    # drip
+layer: wave=sine freq=1200 to=2100 delay=0.27 attack=0 decay=0.05 volume=0.24   # drip
+layer: wave=sine freq=750 to=1400 delay=0.36 attack=0 decay=0.06 volume=0.22    # drip
+layer: wave=sine freq=1050 to=1900 delay=0.5 attack=0 decay=0.05 volume=0.17    # drip
+layer: wave=sine freq=850 to=1550 delay=0.66 attack=0 decay=0.05 volume=0.12    # drip

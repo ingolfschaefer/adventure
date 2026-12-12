@@ -1,0 +1,10 @@
+# crowdCheer – a festival crowd cheers: swelling noise roar with whoops and a few whistles
+volume: 0.8
+layer: wave=noise attack=0.25 decay=0.5 sustain=0.7 sustain-time=0.8 release=0.6 highpass=300 lowpass=3200 tremolo=5:0.25 volume=0.45   # roar
+layer: wave=noise freq=1800 attack=0.3 decay=0.5 sustain=0.6 sustain-time=0.7 release=0.6 lowpass=900 tremolo=3:0.3 volume=0.3          # chest voices
+layer: wave=saw freq=330 to=520 delay=0.1 attack=0.05 decay=0.35 vibrato=6:0.04 lowpass=1600 volume=0.07 pan=-0.4    # "hooray"
+layer: wave=saw freq=280 to=440 delay=0.35 attack=0.05 decay=0.4 vibrato=5:0.05 lowpass=1400 volume=0.07 pan=0.35
+layer: wave=saw freq=400 to=620 delay=0.6 attack=0.05 decay=0.3 vibrato=7:0.04 lowpass=1800 volume=0.06 pan=0.1
+layer: wave=sine freq=1800 to=2600 delay=0.5 attack=0.03 hold=0.1 decay=0.15 volume=0.07 pan=0.5                     # whistle
+layer: wave=sine freq=2000 to=2900 delay=0.95 attack=0.03 hold=0.1 decay=0.2 volume=0.06 pan=-0.5
+layer: wave=noise delay=0.3 attack=0.1 decay=0.4 sustain=0.5 sustain-time=0.6 release=0.4 highpass=2500 tremolo=17:0.8 volume=0.12   # clapping

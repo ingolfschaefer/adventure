@@ -1,0 +1,43 @@
+# market.song – town square: fountain splashing, distant crowd murmur, sparrows and pigeons
+# Ambience loop of 16 s (generated layout). Beds are one-shot triggers lasting the
+# whole loop; their release tails (and those of late events) wrap seamlessly into the loop start.
+tempo: 120
+rows-per-beat: 4
+volume: 1
+
+# fountain: steady rush + fluttering splash
+instrument fountain: wave=noise highpass=700 lowpass=5000 tremolo=0.5:0.25 volume=0.07 attack=0.3 decay=0 sustain=1 sustain-time=15.7 release=1.5
+instrument splashing: wave=noise freq=3000 highpass=1500 lowpass=6000 tremolo=7:0.5 volume=0.035 attack=0.3 decay=0 sustain=1 sustain-time=15.7 release=1.5
+# distant crowd: syllable-rate noise murmurs
+instrument murmur: wave=noise highpass=120 lowpass=600 tremolo=4:0.7 volume=0.07 attack=0.3 decay=0 sustain=1 sustain-time=15.7 release=1.5
+instrument murmur2: wave=noise freq=900 lowpass=800 tremolo=5.25:0.6 volume=0.04 pan=0.3 attack=0.3 decay=0 sustain=1 sustain-time=15.7 release=1.5
+# far-away voices
+instrument voice: wave=saw lowpass=450 attack=0.06 decay=0.1 sustain=0.7 release=0.15 vibrato=5:0.03 tremolo=6:0.5 volume=0.02
+# water slapping into the basin
+instrument splash: wave=noise highpass=1000 lowpass=6000 attack=0.02 decay=0.25 volume=0.04
+# sparrows: tsip-tsip
+instrument chirpL: wave=sine freq=2500 to=3600 attack=0.005 decay=0.07 volume=0.05 pan=-0.5
+instrument chirpL: wave=sine freq=2500 to=3600 delay=0.1 attack=0.005 decay=0.06 volume=0.04 pan=-0.5
+instrument chirpR: wave=sine freq=2500 to=3400 attack=0.005 decay=0.06 volume=0.045 pan=0.55
+instrument chirpR: wave=sine freq=2500 to=3400 delay=0.09 attack=0.005 decay=0.06 volume=0.035 pan=0.55
+# a warbling bird
+instrument trill: wave=sine freq=3000 vibrato=26:0.07 attack=0.02 decay=0.4 volume=0.03 pan=0.2
+# pigeons: roo-coo
+instrument coo: wave=sine freq=400 to=330 attack=0.06 decay=0.35 vibrato=8:0.05 lowpass=1200 volume=0.05 pan=-0.3
+instrument coo: wave=sine freq=400 to=340 delay=0.45 attack=0.06 decay=0.45 vibrato=7:0.05 lowpass=1200 volume=0.045 pan=-0.3
+
+pattern A
+  fountain : x   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  splashing: x   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  murmur   : x   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  murmur2  : x   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  voice    : -   -   -   -   F3? -   -   .   | -   -   -   -   -   -   E3  -   | -   -   -   -   .   -   -   -   | -   -   -   F3? -   -   -   -   | -   -   .   -   -   -   -   -   | -   A2? -   -   .   -   -   -   | -   -   -   A2  -   -   -   .   | -   B2? -   -   .   -   -   -   | -   -   -   -   -   G3  -   -   | -   -   .   -   -   -   -   D3? | -   -   -   .   -   -   -   -   | -   -   E3  -   -   -   -   -   | -   -   .   -   -   -   -   F3  | -   -   -   -   -   .   -   F3  | -   -   -   -   -   .   E3  -   | -   -   -   -   -   -   .   -
+  voice    : -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | F3  -   -   -   -   -   -   .   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   C3  -   -   .   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  splash   : -   -   -   -   -   -   x   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   x   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   x   -   | -   -   -   -   -   -   -   -   | -   -   -   x   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   x   -   -   -   -   -   -   | -   -   -   -   -   -   -   X   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  chirpL   : -   -   -   -   -   -   -   C7  | -   -   D7  -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   G7? -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   G7? -   C7  -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | E7? -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   C7? -   | -   E7  -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+  chirpR   : -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   G7  -   -   D7  -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   C7  | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   C7? -   -   G7  -   A7  | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   G7  -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   D7? -   -   -   -   -
+  trill    : -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   G7  -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   E7? -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   A7? | -   -   -   -   -   -   -   -
+  coo      : -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   G4  -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   F4? | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -   | -   -   -   -   -   -   -   -
+
+order: A
+loop: 0

@@ -1,0 +1,53 @@
+[workspace]
+# the browser build (web/build.sh); plain cargo commands here still mean the engine package
+members = ["web"]
+
+[package]
+default-run = "gaukler"
+name = "adventure"
+version = "0.1.0"
+edition = "2024"
+description = "Gaukler – a scriptable point & click adventure engine"
+
+[lib]
+name = "gaukler"
+path = "src/lib.rs"
+
+[[bin]]
+name = "gaukler"
+path = "src/main.rs"
+
+[[bin]]
+name = "assettool"
+path = "src/bin/assettool.rs"
+
+[dependencies]
+winit = "0.30"
+softbuffer = "0.4"
+image = { version = "0.25", default-features = false, features = ["png"] }
+png = "0.18"
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+rquickjs = { version = "0.15.0", features = ["loader"], optional = true }
+rodio = { version = "0.23", default-features = false, features = ["playback", "vorbis", "wav"] }
+notify = "9.0.0"
+notify-debouncer-mini = "0.8.0"
+# std::time on native; the browser clock on wasm (std::time::Instant panics there)
+web-time = "1"
+
+# the browser's JS engine runs the game scripts on wasm (src/script/browser.rs)
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+wasm-bindgen = "0.2"
+js-sys = "0.3"
+
+[features]
+default = ["scripting"]
+# the QuickJS runtime for game scripts; without it a game runs on its defs.json (web prototype)
+scripting = ["dep:rquickjs"]
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3

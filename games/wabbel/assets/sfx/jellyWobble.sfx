@@ -1,0 +1,6 @@
+# jellyWobble – gelatinous wobble: a sine bending wildly up and down, wobbling louder/softer
+volume: 0.8
+layer: wave=sine     freq=170 to=130 attack=0.02 decay=0.65 vibrato=7:0.28 tremolo=7:0.45 volume=0.55
+layer: wave=triangle freq=85 to=65 attack=0.02 decay=0.6 vibrato=7:0.28 lowpass=600 volume=0.3
+layer: wave=sine     freq=340 to=260 attack=0.02 decay=0.4 vibrato=7:0.3 volume=0.12
+layer: wave=noise    freq=700 attack=0.005 decay=0.08 lowpass=900 volume=0.15    # squish at the start

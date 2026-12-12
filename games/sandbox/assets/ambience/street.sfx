@@ -1,0 +1,2 @@
+# street wind (loops as ambience)
+layer: wave=noise attack=0.5 sustain=1 sustain-time=6 decay=0 release=0.5 lowpass=500 tremolo=0.2:0.5 volume=0.15

@@ -1,0 +1,6 @@
+# creak – old wood creaks (the talking counter): stick-slip groan up, then down
+volume: 0.85
+layer: wave=saw    freq=70 to=115 attack=0.04 hold=0.18 decay=0.12 vibrato=7:0.12 highpass=450 lowpass=2600 volume=0.5
+layer: wave=square duty=0.08 freq=72 to=118 attack=0.04 hold=0.18 decay=0.12 vibrato=7:0.12 highpass=700 lowpass=3500 volume=0.2
+layer: wave=saw    freq=120 to=62 delay=0.32 attack=0.03 hold=0.2 decay=0.15 vibrato=5:0.15 highpass=450 lowpass=2400 volume=0.45
+layer: wave=square duty=0.08 freq=118 to=60 delay=0.32 attack=0.03 hold=0.2 decay=0.15 vibrato=5:0.15 highpass=700 lowpass=3500 volume=0.18

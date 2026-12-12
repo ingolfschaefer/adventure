@@ -1,0 +1,15 @@
+# fanfare – short triumphant brass fanfare: C-E-G-C', G, then a held C' chord with drum rolls
+volume: 0.75
+layer: wave=square duty=0.35 freq=523.25 attack=0.015 hold=0.08 decay=0.04 lowpass=3200 volume=0.3
+layer: wave=square duty=0.35 freq=659.26 delay=0.13 attack=0.015 hold=0.08 decay=0.04 lowpass=3200 volume=0.3
+layer: wave=square duty=0.35 freq=783.99 delay=0.26 attack=0.015 hold=0.08 decay=0.04 lowpass=3200 volume=0.3
+layer: wave=square duty=0.35 freq=1046.5 delay=0.39 attack=0.015 hold=0.18 decay=0.08 lowpass=3200 volume=0.3
+layer: wave=square duty=0.35 freq=783.99 delay=0.68 attack=0.015 hold=0.08 decay=0.04 lowpass=3200 volume=0.28
+# the long final chord
+layer: wave=square duty=0.35 freq=1046.5 delay=0.82 attack=0.02 decay=0.1 sustain=0.85 sustain-time=0.5 release=0.3 vibrato=5.5:0.008 lowpass=3200 volume=0.3
+layer: wave=square duty=0.3 freq=659.26 delay=0.82 attack=0.03 decay=0.1 sustain=0.8 sustain-time=0.5 release=0.3 vibrato=5.5:0.008 lowpass=2600 volume=0.2
+layer: wave=saw    freq=261.63 delay=0.82 attack=0.03 decay=0.1 sustain=0.8 sustain-time=0.5 release=0.3 lowpass=1500 volume=0.18
+# kettle drum
+layer: drum=tom freq=130 delay=0.39 volume=0.45
+layer: drum=tom freq=98 delay=0.82 volume=0.55
+layer: drum=snare delay=0.68 volume=0.2

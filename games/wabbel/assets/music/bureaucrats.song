@@ -1,0 +1,60 @@
+# bureaucrats.song – "Pavane for the Toll Collector" (Dungeon Gate)
+# A pompous, slightly silly pavane in F (Ionian) for a consort of crumhorns
+# (treble, tenor, bass), a tabor beating the stately long-short-short pavane step,
+# a scratching quill and – at every cadence – the official rubber stamp. KA-CHUNK.
+# Bars are 4/4 (8 eighth-note rows). Form: A (8 bars) | B "reading the ledger" (8 bars), looping.
+
+tempo: 84
+rows-per-beat: 2
+volume: 0.6
+
+# crumhorns: buzzy, hollow square waves with a low cutoff
+instrument crumhorn: wave=square duty=0.5 lowpass=1300 attack=0.02 release=0.06 volume=0.15 pan=-0.15
+instrument tenor:    wave=square duty=0.5 lowpass=1000 attack=0.03 release=0.08 volume=0.09 pan=0.25
+instrument bass:     wave=square duty=0.5 lowpass=520 attack=0.02 release=0.06 volume=0.2
+instrument bass:     wave=triangle attack=0.02 release=0.06 volume=0.12
+# percussion: pavane tabor, a big drum, the quill and the stamp (thud + slap)
+instrument tabor:    drum=snare decay=0.1 volume=0.13 pan=0.1
+instrument drum:     drum=frame volume=0.3
+instrument quill:    drum=hat decay=0.03 volume=0.1 pan=0.5
+instrument stamp:    drum=tom freq=120 to=55 decay=0.12 noise=0.25 volume=0.45
+instrument stamp:    drum=clap decay=0.06 volume=0.35
+
+# --- A: bars 1-4 (F F Bb C) – the procession enters ---
+pattern A1
+  crumhorn: F4! -  -  -  A4 -  C5 -  | F5! -  -  -  -  -  C5 -  | D5! -  -  -  Bb4 - D5 -  | C5! -  -  -  -  -  .  .
+  tenor:    A3  -  -  -  -  -  -  -  | A4  -  -  -  -  -  -  -  | F4  -  -  -  -   - -  -  | G4  -  -  -  -  -  .  .
+  bass:     F2  -  -  -  C3 -  -  -  | F2  -  -  -  A2 -  -  -  | Bb2 -  -  -  F2  - -  -  | C3  -  -  -  C2 -  .  .
+  tabor:    x   .  .  .  x  .  x  .  | x   .  .  .  x  .  x  .  | x   .  .  .  x   . x  .  | x   .  .  .  x  .  .  .
+  drum:     X   .  .  .  .  .  .  .  | .   .  .  .  .  .  .  .  | X   .  .  .  .   . .  .  | x   .  .  .  .  .  .  .
+  stamp:    .   .  .  .  .  .  .  .  | .   .  .  .  .  .  .  .  | .   .  .  .  .   . .  .  | .   .  .  .  .  .  x  X
+
+# --- A: bars 5-8 (Dm Gm C7 F) ---
+pattern A2
+  crumhorn: D5! -  -  -  F5 -  D5 -  | G4! -  A4 Bb4 C5 - D5 -  | C5! -  -  -  Bb4 - G4 -  | A4! -  -  -  F4 -  .  .
+  tenor:    A4  -  -  -  -  -  -  -  | D4  -  -  -   -  - -  -  | E4  -  -  -  -   - -  -  | C4  -  -  -  -  -  .  .
+  bass:     D3  -  -  -  A2 -  -  -  | G2  -  -  -   Bb2 - -  -  | C3  -  -  -  C2  - -  -  | F2  -  -  -  C2 -  .  .
+  tabor:    x   .  .  .  x  .  x  .  | x   .  .  .   x  . x  .  | x   .  .  .  x   . x  .  | x   .  .  .  x  .  .  .
+  drum:     X   .  .  .  .  .  .  .  | .   .  .  .   .  . .  .  | X   .  .  .  .   . .  .  | x   .  .  .  .  .  .  .
+  stamp:    .   .  .  .  .  .  .  .  | .   .  .  .   .  . .  .  | .   .  .  .  .   . .  .  | .   .  .  .  .  .  x  X
+
+# --- B: bars 1-4 (Dm Gm C7 F) – reading the ledger, quill scratching ---
+pattern B1
+  crumhorn: A4 .  A4 .  A4 .  A4 .  | Bb4 . Bb4 . Bb4 . A4 .  | G4 .  G4 .  G4 .  Bb4 . | A4! -  -  -  .  .  .  .
+  tenor:    F4 -  -  -  -  -  -  -  | D4  -  -  -  -  -  -  -  | E4 -  -  -  -  -  -   - | C4  -  -  -  .  .  .  .
+  bass:     D3 -  -  -  A2 -  -  -  | G2  -  -  -  D3 -  -  -  | C3 -  -  -  G2 -  -   - | F2  -  -  -  .  .  .  .
+  tabor:    x  .  .  .  x  .  x  .  | x   .  .  .  x  .  x  .  | x  .  .  .  x  .  x   . | x   .  .  .  .  .  .  .
+  quill:    .  x  .  x  .  x  x  x  | .   x  .  x  .  x  x  x  | .  x  .  x  .  x  x   x | .   .  .  .  .  .  .  .
+  stamp:    .  .  .  .  .  .  .  .  | .   .  .  .  .  .  .  .  | .  .  .  .  .  .  .   . | .   .  .  .  X  .  X  .
+
+# --- B: bars 5-8 (Bb F Gm C) – grand flourish, half cadence back to A ---
+pattern B2
+  crumhorn: D5! -  -  -  C5 -  Bb4 - | A4! -  -  -  G4 -  F4 -  | Bb4! - D5 -  G5 -  -  -  | E5! -  -  -  C5 -  .  .
+  tenor:    F4  -  -  -  -  -  -   - | C4  -  -  -  -  -  -  -  | D4  -  -  -  -  -  -  -  | G4  -  -  -  -  -  .  .
+  bass:     Bb2 -  -  -  F2 -  -   - | F2  -  -  -  C3 -  -  -  | G2  -  -  -  D3 -  -  -  | C3  -  -  -  C2 -  .  .
+  tabor:    x   .  .  .  x  .  x   . | x   .  .  .  x  .  x  .  | x   .  .  .  x  .  x  x  | x   .  .  .  x  .  .  .
+  drum:     X   .  .  .  .  .  .   . | .   .  .  .  .  .  .  .  | X   .  .  .  .  .  .  .  | X   .  .  .  .  .  .  .
+  stamp:    .   .  .  .  .  .  .   . | .   .  .  .  .  .  .  .  | .   .  .  .  .  .  .  .  | .   .  .  .  .  .  x  X
+
+order: A1 A2 B1 B2
+loop: 0

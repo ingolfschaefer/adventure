@@ -1,0 +1,8 @@
+# chomp – a mimic chest bites: wooden lid clack, then crunching
+volume: 0.85
+layer: wave=square duty=0.4 freq=160 to=80 attack=0 decay=0.08 lowpass=1800 volume=0.45   # lid slams shut
+layer: wave=noise freq=6000 attack=0 decay=0.05 lowpass=2600 volume=0.55
+layer: wave=triangle freq=420 to=260 attack=0 decay=0.04 volume=0.35                      # wooden clack
+layer: wave=noise freq=900 delay=0.06 attack=0.005 decay=0.16 lowpass=3000 tremolo=32:0.8 volume=0.5   # crunch
+layer: wave=noise freq=1400 delay=0.26 attack=0.005 decay=0.12 lowpass=3500 tremolo=40:0.8 volume=0.4  # crunch 2
+layer: wave=square duty=0.4 freq=140 to=90 delay=0.26 attack=0 decay=0.05 lowpass=1500 volume=0.25
